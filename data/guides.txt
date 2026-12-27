@@ -1,0 +1,57 @@
+# Build suggestions for the first-run setup. Picked from the Mobalytics class pages on 26 Dec 2026 (PoE 2 1.0).
+# class :: stage (level | end | both) :: style (melee | ranged | spells | minions, or empty) :: title :: author :: page name on mobalytics.gg/poe-2/builds/ :: how many players saved it
+# The setup shows the most-saved ones that fit, four at most. Add, change or delete lines freely.
+Warrior :: level :: melee :: Shield Wall Smith of Kitava league starter :: lundburgerr :: warrior-league-start-lundburgerr :: 1.7K
+Warrior :: level :: melee :: Fire Bear Smith of Kitava (one main button) :: Skadoosh :: balrog-fire-bear-smith :: 2.2K
+Warrior :: both :: melee :: Fire Spin2Win Smith of Kitava, campaign and endgame :: BlazeworksTV :: blazeworks-tv-fire-cyclone-smith-of-kitava :: 1.3K
+Warrior :: level :: melee :: Aftershock armour-stacking Titan :: Carnarius :: carnarius-behemoth-aftershock-armour-stacking-titan :: 943
+Warrior :: end :: melee :: Sunder Slammer Titan :: Ulfhednar :: titan-sunder-slammer-ulfhednar :: 438
+Sorceress :: both :: spells :: Cold Caster Chronomancer, league start to endgame :: Ky :: cold-caster-chronomancer-ky :: 1.3K
+Sorceress :: level :: spells :: ChronoNova Chronomancer campaign guide :: OperatorOtter :: chrononova-campaign-guide-operatorotter :: 783
+Sorceress :: level :: spells :: Sorceress levelling guide :: Fubgun :: sorceress-league-starter-leveling-guide :: 502
+Sorceress :: end :: spells :: Comet Chronomancer :: PaintMasterPoE :: cold-cast-on-crit-archmage-paintmaster :: 3.3K
+Sorceress :: end :: spells :: Spark Comet endgame guide :: BigDaddy Gaming :: crit-spark-starter-bigdaddy :: 875
+Sorceress :: end :: spells :: Spark Comet Stormweaver endgame guide :: animeprincess :: spark-comet-stormweaver-endgame-guide :: 784
+Ranger :: level :: ranged :: Lightning Arrow Deadeye levelling guide :: Fubgun :: fubgun-deadeye-leveling :: 12.6K
+Ranger :: level :: ranged :: Ice Shot Deadeye levelling guide :: Fubgun :: ice-shot-deadeye-leveling-guide :: 9.7K
+Ranger :: both :: ranged :: Poison Pathfinder, levelling and endgame :: Path of Evening :: poisonburst-arrow-pathfinder-leveling :: 1.6K
+Ranger :: both :: spells :: Poison Blade Vortex Pathfinder, level 1 to endgame :: Ky :: acidic-concoction-pathfinder :: 1.3K
+Ranger :: end :: ranged :: Lightning Arrow Deadeye :: Fubgun :: lightning-arrow-farmer-fubgun :: 18.7K
+Ranger :: end :: ranged :: Ice Shot Deadeye :: Fubgun :: ice-shot-deadeye :: 8.8K
+Mercenary :: level :: ranged :: Permafrost crossbow Witchhunter :: Pohx :: pohx-shatter-tactician :: 4.7K
+Mercenary :: level :: ranged :: Tactician buff stacker :: Ruetoo :: ruetoo-tactician-mirage :: 3.1K
+Mercenary :: level :: melee :: Cyclone Gemling Legionnaire :: Sanavixx :: sanavixx-cyclone-gemling-guide :: 180
+Mercenary :: end :: ranged :: Instant Snipe machine gun Gemling :: ds_lily :: instant-snipe-machine-gun-ds-lily :: 349
+Mercenary :: end :: ranged :: Supercharged One Shot Gemling :: kingkongor :: supercharged-one-shot-gemling-kingkongor :: 234
+Mercenary :: end :: ranged :: Ignite Grenade Gemling :: Redviles :: redviles-ignite-grenade-gemling :: 191
+Monk :: both :: melee :: Whirling Trinity Martial Artist, league start to endgame :: Ronarray :: martial-artist-monk-build-league-starter-to-endgame :: 13.3K
+Monk :: both :: melee :: Spin to Win Martial Artist, levelling and endgame :: Scorpius :: martial-artist-league-starter-scorpius :: 2.9K
+Monk :: level :: melee :: Chaos Dagger Acolyte of Chayula :: CaptainLance9 :: chaos-dagger-chayula-shade-master :: 2.9K
+Monk :: level :: melee :: Easy Ice Monk levelling :: Spud the King :: spud-the-king-hollow-palm-technique-ice-monk-levelling :: 304
+Monk :: end :: melee :: Acolyte of Decay endgame guide :: Jungroan :: acolyte-of-decay-whirling-blades :: 351
+Witch :: both :: spells :: Essence Drain and Contagion Lich, level 1 to endgame :: DEADRABB1T :: chaos-dot-lich-starter-deadrabbit :: 12.7K
+Witch :: both :: spells :: Essence Drain and Contagion Infernalist, level 1 to endgame :: DEADRABB1T :: edc-blackflame-infernalist-league-starter-to-endgame :: 5.7K
+Witch :: both :: spells :: Plants Abyssal Lich, level 1 to endgame :: DEADRABB1T :: plants-lich-deadrabb1t :: 5.7K
+Witch :: level :: minions :: Minion Infernalist levelling guide :: AaronActionRPG :: aaron-action-rpg-minion-infernalist-levelling :: 854
+Witch :: end :: spells :: Blood Mage Forever :: ImJustAnthony :: anthonys-vampire-queen :: 7.8K
+Witch :: end :: spells :: Flameblast and Fireball Demon Form Infernalist :: FunkehChicken :: demon-flameblast-fireball-uncapped-demon-form-infernalist :: 381
+Huntress :: level :: minions :: Zoo Companion Huntress league starter :: imortilize :: companion-huntress-league-starter :: 2.1K
+Huntress :: level :: minions :: Spirit Walker Beast Master :: CaptainLance9 :: spirit-walker-beast-master :: 3.9K
+Huntress :: both ::  :: Radiant Grief Ritualist, levelling and endgame :: KallTorak :: radiant-grief-righteous-fire-ritualist :: 1.6K
+Huntress :: end :: minions :: Zoo Companion Huntress for top-tier maps :: imortilize :: zoo-companion-huntress-imortilize :: 699
+Druid :: both :: melee :: Bear Shaman, league start to endgame :: Ronarray :: bear-druid-build-league-starter-to-endgame :: 10.1K
+Druid :: level :: spells :: Plant Oracle levelling guide :: Raxxanterax :: plant-oracle-druid-leveling-build-guide :: 7.0K
+Druid :: both :: melee :: Wyvern Oracle, league start to endgame :: Augiesaint :: wyvern-oracle-druid-league-starter :: 831
+Druid :: level :: melee :: Shred Oracle league starter :: Screamheart :: arctic-wolf-druid-screamheart :: 811
+Druid :: end :: spells :: Plant Oracle endgame guide :: Raxxanterax :: plant-druid-oracle-endgame-guide :: 3.7K
+Druid :: both :: melee :: Frost Wolf, levelling and endgame :: Medieval Marty :: frost-wolf-shaman-leveling :: 965
+Duelist :: level :: melee :: Flash Step Eviscerate Master at Arms :: FGKorbyn21 :: fgkorbyn21-eviscerate-duelist :: 7.1K
+Duelist :: level :: melee :: Explosive Bleed Master at Arms :: p4wnyhof :: p4wnyhofs-explosive-bleed-master-at-arms-duelist :: 2.8K
+Duelist :: both :: melee :: Cyclone and Charged Slash Master at Arms, league start to endgame :: Ronarray :: cyclone-duelist-build-leveling-starter :: 
+Duelist :: level :: melee :: Swordspinner Knight :: Woolie :: woolie-cyclone-duelist :: 1.1K
+Duelist :: end :: melee :: Sandblast Autobomber Master at Arms :: Phylaris POE :: phylaris-duelist-swords :: 515
+Shadow :: both :: melee :: Shadow Eclipse Assassin, league start to endgame :: Lazy Exile :: lazy-exile-shadow-eclipse-assassin-league-starter :: 5.4K
+Shadow :: both :: melee :: Whirling Viper daggers Infiltrator, levelling and endgame :: Screamheart :: screamhearts-shadow-daggers-build-guide :: 5.2K
+Shadow :: both :: melee :: Perma Eclipse Dagger Assassin, levelling and endgame :: Scorpius :: scorpius-shadow-league-starter :: 2.4K
+Shadow :: end :: melee :: Shadow endgame guide (Infiltrator) :: Fubgun :: fubgun-shadow-endgame-build-guide :: 782
+Shadow :: end :: melee :: Eviscerate Assassin, budget to endgame :: Lazy Exile :: agnar-assassin-eviscerate :: 655

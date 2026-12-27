@@ -1,0 +1,50 @@
+# act|zone|what to do there|from level. Order from maxroll's league start guide (11 Dec 2026). Acts 4 to 6: any order, so the bonuses lead the way.
+1|Clearfell|Kill Beira for cold resistance, then find the Mud Burrow|0
+1|Mud Burrow|Kill The Devourer, then talk to Renly in town|0
+1|The Grelwood|Find the Tree of Souls, then the way to The Red Vale|0
+1|The Red Vale|Use the 3 Rust Altars and kill The Rust King|0
+1|The Grim Tangle|Go through it to the Cemetery|0
+1|Cemetery of the Eternals|Find the Mausoleum and the Tomb|0
+1|Mausoleum of the Praetor|Kill Draven|0
+1|Tomb of the Consort|Kill Asinia, then go back to the Cemetery for Lachlann|0
+1|Hunting Grounds|Kill The Crowbell for 2 passive points|0
+1|Freythorn|Do the Rituals and kill The King in the Mists for +30 Spirit|0
+1|Ogham Farmlands|Find Una's Lute and take it to town for 2 passive points|0
+1|Ogham Village|Find Renly's tools, then kill The Executioner|0
+1|The Manor Ramparts|Go through it to Ogham Manor|0
+1|Ogham Manor|Kill Candlemass for +20 life, then Count Ogham|0
+2|Vastiri Outskirts|Kill Rathbreaker, then get on the Caravan|0
+2|Mawdun Quarry|Use the Desert Map. Go through it to the Mine|0
+2|Mawdun Mine|Kill Rudja and free Risu|0
+2|Traitor's Passage|Kill Balbala. She drops the key to your first trial|0
+2|The Halani Gates|Talk to Asala, then chase Jamanra|0
+2|Trial of the Sekhemas|Your first trial: 2 ascendancy points|22
+2|Keth|Kill Kabala for 2 passive points. Snakes here drop a relic you need later|0
+2|The Lost City|Go through it to Buried Shrines|0
+2|Buried Shrines|Kill Azarian and take the Essence of Water|0
+2|Mastodon Badlands|Go through it to The Bone Pits|0
+2|The Bone Pits|Get the Sun Clan relic, then kill Iktab and Ekbab|0
+2|Valley of the Titans|Put both relics on the altar for +1 charm slot|0
+2|The Titan Grotto|Kill Zalmarath and take his Flame Ruby to Zarka in town. She makes the horn|0
+2|Clear the sandstorm|This unlocks Deshar. Use the Desert Map to go to The Halani Gates, then use the horn at the front of the caravan. No horn? Take Zalmarath's Flame Ruby to Zarka in town|0|step
+2|Deshar|Now on the Desert Map. Find the Final Letter, it's worth 2 passive points|0
+2|Path of Mourning|Go through it to The Spires of Deshar|0
+2|The Spires of Deshar|Click the Garukhan shrine, then kill Tor Gul|0
+2|The Dreadnought|Buy new flasks first. The act boss is at the end|0
+3|Sandswept Marsh|Go through it to the town|0
+3|Jungle Ruins|Kill Mighty Silverfist for 2 passive points|0
+3|The Venom Crypts|Find the venom and give it to Servi in town|0
+3|Infested Barrens|Find the way to Chimeral Wetlands|0
+3|Chimeral Wetlands|Kill Xyclucian. It drops the key to your second trial|0
+3|Jiquani's Machinarium|Kill Blackjaw for fire resistance|0
+3|Jiquani's Sanctum|Power both generators, then kill Zicoatl|0
+3|The Matlan Waterways|Pull the levers, then the big one at the end|0
+3|The Azak Bog|Kill Ignagduk for +30 Spirit|0
+3|Trial of Chaos|Your second trial: 2 more ascendancy points|36
+3|The Drowned City|Find the way to The Apex of Filth|0
+3|The Molten Vault|Beat Mektul to unlock the Reforging Bench|0
+3|The Apex of Filth|Kill the Queen of Filth|0
+3|Temple of Kopec|Kill Ketzuil, then follow Alva|0
+3|Utzaal|Kill Viper Napuatzi|0
+3|Aggorat|Use a Sacrificial Heart at the altar for 2 passive points|0
+3|The Black Chambers|Kill Doryani, the act boss|0

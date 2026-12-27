@@ -1,0 +1,29 @@
+# act|zones where you get it (first = shown)|what you get|how|zones to do first. Checked 21 Dec 2026: maxroll + mobalytics + metabot agree on each (PoE 2 1.0).
+1|Clearfell|+10% cold resistance|Kill Beira of the Rotten Pack
+1|Hunting Grounds|+2 passive points|Kill The Crowbell
+1|Freythorn|+30 Spirit|Do the Rituals, then kill The King in the Mists
+1|Ogham Farmlands|+2 passive points|Find Una's Lute and give it to Una in town
+1|Ogham Manor|+20 life|Kill Candlemass, the Living Rite
+2|Keth|+2 passive points|Kill Kabala, Constrictor Queen
+2|Valley of the Titans;The Bone Pits;Keth|+1 charm slot|It takes 2 relics, dropped by enemies in Keth and The Bone Pits. Put them on the altar in Valley of the Titans|Keth;The Bone Pits
+2|Deshar|+2 passive points|Find the Final Letter and give it to Shambrin in town
+2|The Spires of Deshar|+10% lightning resistance|Click the Sisters of Garukhan shrine
+3|Jungle Ruins|+2 passive points|Kill Mighty Silverfist
+3|The Venom Crypts|Pick 1 of 3 bonuses|Find the Venom Vial and give it to Servi in town
+3|Jiquani's Machinarium|+10% fire resistance|Kill Blackjaw, the Remnant
+3|The Azak Bog|+30 Spirit|Kill Ignagduk, the Bog Witch
+3|Aggorat;Utzaal|+2 passive points|Get a Sacrificial Heart from enemies and use it at the altar in Aggorat
+4|Whakapanu Island|Pick 1 of 2 defence bonuses|Kill the Great White One and take the Shark Fin to Kaimana
+4|Eye of Hinekora|+5% mana|Pay respects in the Silent Hall
+4|Abandoned Prison;Solitary Confinement|+30% flask recovery|Find the Goddess of Justice and pick life or mana
+4|Journey's End|+2 passive points|Do the Dark Mists quest and kill Omniphobia
+4|Halls of the Dead|+5 Dexterity or +5% lightning resistance|Finish Tawhoa's test
+4|Halls of the Dead|+5 Intelligence or +5% cold resistance|Finish Tasalio's test
+4|Halls of the Dead|+5 Strength or +5% fire resistance|Finish Ngamahu's test
+4|Trial of the Ancestors|+2 passive points|Beat Yama the White, then speak to Hinekora
+5|The Cisterns|+5% life|Break the Roach Nests on the Waterwheel, then use the Mysterious Vial
+5|The Grand Arena|+2 passive points|Kill Thrax, Cyclops of Trarthus
+5|Blighted Crypt|+40 Spirit|Destroy the Heart of the Blight and use the Gemcrust Skull
+5|Den of Pleasure|+2 passive points|Kill Armando, the Showman
+6|Oriana's Dream|+2 passive points|Kill Oriana, the Fractured
+6|Nexus of Nightmare|+2 passive points|Finish the campaign, then speak to Doryani

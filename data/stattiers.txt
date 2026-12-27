@@ -1,0 +1,396 @@
+# slot|stat|level it starts at:lowest roll. From the game's own mod list (repoe-fork), PoE 2 1.0
+amulet|# Life Regeneration per second|1:1,5:2.1,11:3.1,17:4.1,26:6.1,35:9.1,47:13.1,58:18.1,68:23.1,75:29.1
+amulet|#% increased Armour|2:10,16:15,33:21,46:27,54:33,65:39,75:45
+amulet|#% increased Cast Speed|1:9,18:13,35:15,51:17,60:19,66:21
+amulet|#% increased Critical Damage Bonus|8:10,21:15,31:20,45:25,59:30,74:35
+amulet|#% increased Critical Hit Chance|5:10,20:15,30:20,44:25,58:30,72:35
+amulet|#% increased Evasion Rating|2:10,16:15,33:21,46:27,54:33,70:39,77:45
+amulet|#% increased Mana Regeneration Rate|1:10,18:20,29:30,42:40,55:50,79:60
+amulet|#% increased Rarity of Items found|3:6,10:8,24:11,29:12,40:15,47:16
+amulet|#% increased Spell Damage|1:9,16:15,33:21,46:27,60:33,75:39
+amulet|#% increased maximum Energy Shield|2:10,16:15,33:21,46:27,54:33,65:39,75:45
+amulet|#% increased maximum Life|33:3,60:5,75:7
+amulet|#% increased maximum Mana|33:3,60:5,75:7
+amulet|#% of Damage taken Recouped as Life|30:10,44:13,56:16,68:19,79:22
+amulet|#% of Damage taken Recouped as Mana|31:10,45:13,57:16,69:19,80:22
+amulet|+# to Accuracy Rating|1:11,11:33,18:61,26:85,36:124,48:168,58:237,67:347
+amulet|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+amulet|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+amulet|+# to Level of all Melee Skills|5:1,41:2,75:3
+amulet|+# to Level of all Minion Skills|5:1,41:2,75:3
+amulet|+# to Level of all Projectile Skills|5:1,41:2,75:3
+amulet|+# to Level of all Spell Skills|10:1,41:2,75:3
+amulet|+# to Level of all Trap Skills|5:1,41:2,75:3
+amulet|+# to Spirit|16:30,25:34,33:38,46:43,54:47
+amulet|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+amulet|+# to all Attributes|1:2,11:5,22:8,33:11,44:14,55:17,66:19,75:21,82:23
+amulet|+# to maximum Energy Shield|1:8,11:15,16:21,25:25,33:34,46:42,54:52,65:62,70:71,80:80
+amulet|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120,60:140
+amulet|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105,65:125,70:150,75:165,82:180
+amulet|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+amulet|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+amulet|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+amulet|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+amulet|+#% to all Elemental Resistances|12:3,26:6,40:9,54:12,68:15,80:17
+belt|# Life Regeneration per second|1:1,5:2.1,11:3.1,17:4.1,26:6.1,35:9.1,47:13.1,58:18.1,68:23.1
+belt|# to # Physical Thorns damage|1:2,10:6,19:14,38:30,48:50.5,63:81,74:126.5
+belt|#% increased Charm Charges gained|2:5,16:11,32:17,48:23,70:29,81:35
+belt|#% increased Charm Effect Duration|8:4,33:10,46:16,60:22,75:28
+belt|#% increased Flask Charges gained|2:5,16:11,32:17,48:23,70:29,81:35
+belt|#% increased Flask Life Recovery rate|1:5,16:11,33:17,46:23,60:29,75:35
+belt|#% increased Flask Mana Recovery rate|5:5,11:11,26:17,36:23,54:29,63:35
+belt|#% reduced Charm Charges used|3:10,18:13,33:16,50:19,72:22,81:25
+belt|#% reduced Flask Charges used|3:10,18:13,33:16,50:19,72:22,81:25
+belt|+# to Armour|1:12,11:23,16:52,25:69,33:108,46:141,54:187,65:226,70:268,80:312
+belt|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31,81:34
+belt|+# to Stun Threshold|1:6,8:12,15:30,22:50,29:73,36:98,45:125,54:164,63:207,72:254
+belt|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120,60:140,65:160
+belt|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105
+belt|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+belt|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+belt|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+belt|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+belt|Flasks gain # charges per Second|1:0.3,16:0.4,32:0.4,55:0.5,75:0.6
+body|# Life Regeneration per second|1:1,5:2.1,11:3.1,17:4.1,26:6.1,35:9.1,47:13.1,58:18.1,68:23.1,75:29.1,81:33.1
+body|# to # Physical Thorns damage|1:2,10:6,19:14,38:30,48:50.5,63:81,74:126.5
+body|#% increased Armour|2:15,16:27,35:43,46:56,54:68,60:80,65:92,75:101
+body|#% increased Armour and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+body|#% increased Armour and Evasion|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+body|#% increased Armour, Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+body|#% increased Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+body|#% increased Energy Shield Recharge Rate|48:16,66:20,81:24
+body|#% increased Evasion Rating|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+body|#% increased Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+body|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+body|#% reduced Duration of Bleeding on You|21:40,37:45,50:50,64:55,76:60
+body|#% reduced Ignite Duration on you|21:36,37:41,50:46,64:51,76:56
+body|#% reduced Poison Duration on you|21:40,37:45,50:50,64:55,76:60
+body|+# to Armour|1:16,8:28,16:57,25:78,33:99,46:128,54:160,60:191,65:222,75:249,79:278
+body|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+body|+# to Evasion Rating|1:11,8:19,16:47,25:67,33:88,46:117,54:147,60:177,65:208,75:235,79:262
+body|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+body|+# to Spirit|16:30,25:34,33:38,46:43,54:47,60:51,65:54,78:57
+body|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+body|+# to Stun Threshold|1:6,8:12,15:30,22:50,29:73,36:98,45:125,54:164,63:207,72:254
+body|+# to maximum Energy Shield|1:10,8:18,16:25,25:31,33:36,46:42,54:48,60:61,65:74,70:81,79:91
+body|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120,60:140,65:160,70:180,75:200,80:225
+body|+#% of Armour also applies to Elemental Damage|1:14,16:20,36:26,48:32,66:38,81:44
+body|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+body|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+body|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+body|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+body|Gain Deflection Rating equal to #% of Evasion Rating|1:8,16:12,36:15,48:18,66:21,81:24
+boots|# Life Regeneration per second|1:1,5:2.1,11:3.1,17:4.1,26:6.1,35:9.1,47:13.1,58:18.1
+boots|#% increased Armour|2:15,16:27,35:43,46:56,54:68,60:80,65:92
+boots|#% increased Armour and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+boots|#% increased Armour and Evasion|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+boots|#% increased Armour, Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+boots|#% increased Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+boots|#% increased Energy Shield Recharge Rate|48:16
+boots|#% increased Evasion Rating|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+boots|#% increased Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+boots|#% increased Movement Speed|1:10,16:15,33:20,46:25,65:30,82:35
+boots|#% increased Rarity of Items found|3:6,24:11,40:15
+boots|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+boots|#% reduced Chill Duration on you|20:36,36:41,49:46,63:51,75:56
+boots|#% reduced Freeze Duration on you|20:36,36:41,49:46,63:51,75:56
+boots|#% reduced Shock duration on you|20:36,36:41,49:46,63:51,75:56
+boots|+# to Armour|1:16,8:28,16:57,25:78,33:99,46:128,54:160
+boots|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+boots|+# to Evasion Rating|1:11,8:19,16:47,25:67,33:88,46:117,54:147
+boots|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+boots|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+boots|+# to Stun Threshold|1:6,8:12,15:30,22:50,29:73,36:98,45:125,54:164,63:207,72:254,80:305
+boots|+# to maximum Energy Shield|1:10,8:18,16:25,25:31,33:36,46:42,54:48
+boots|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120,60:140
+boots|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105
+boots|+#% of Armour also applies to Elemental Damage|1:14,16:20,36:26,48:32,66:38
+boots|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+boots|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+boots|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+boots|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+boots|Gain Deflection Rating equal to #% of Evasion Rating|1:8,16:12,36:15,48:18,66:21
+focus|#% increased Armour|2:15,16:27,35:43,46:56,54:68,60:80,65:92
+focus|#% increased Armour and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+focus|#% increased Armour and Evasion|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+focus|#% increased Armour, Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+focus|#% increased Cast Speed|1:9,15:13,30:16,45:19,60:22,70:25
+focus|#% increased Critical Hit Chance for Spells|11:27,21:34,28:40,41:47,59:54
+focus|#% increased Critical Spell Damage Bonus|8:10,21:15,30:20,44:25,59:30
+focus|#% increased Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+focus|#% increased Energy Shield Recharge Rate|48:16,66:20,81:24
+focus|#% increased Evasion Rating|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+focus|#% increased Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+focus|#% increased Mana Regeneration Rate|1:10,18:20,29:30,42:40,55:50,79:60
+focus|#% more Spell Damage|1:10,12:13,25:16,40:18,55:20
+focus|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+focus|+# to Armour|1:16,8:28,16:57,25:78,33:99,46:128,54:160,60:191,65:222,75:249,79:278
+focus|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+focus|+# to Evasion Rating|1:11,8:19,16:47,25:67,33:88,46:117,54:147,60:177,65:208,75:235,79:262
+focus|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+focus|+# to Level of all Spell Skills|33:1
+focus|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+focus|+# to maximum Energy Shield|1:10,8:18,16:25,25:31,33:36,46:42,54:48,60:61,65:74,70:81
+focus|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105,65:125,70:150
+focus|+#% of Armour also applies to Elemental Damage|1:14,16:20,36:26,48:32,66:38,81:44
+focus|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+focus|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+focus|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+focus|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+focus|Gain Deflection Rating equal to #% of Evasion Rating|1:8,16:12,36:15,48:18,66:21,81:24
+gloves|#% increased Armour|2:15,16:27,35:43,46:56,54:68,60:80,65:92
+gloves|#% increased Armour and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+gloves|#% increased Armour and Evasion|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+gloves|#% increased Armour, Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+gloves|#% increased Attack Speed|1:5,22:8,37:11,60:14
+gloves|#% increased Critical Hit Chance|5:10,20:15,30:20,44:25,58:30
+gloves|#% increased Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+gloves|#% increased Energy Shield Recharge Rate|48:16
+gloves|#% increased Evasion Rating|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+gloves|#% increased Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+gloves|#% increased Rarity of Items found|3:6,24:11,40:15
+gloves|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+gloves|+# to Accuracy Rating|1:11,11:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+gloves|+# to Armour|1:16,8:28,16:57,25:78,33:99,46:128,54:160
+gloves|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31,81:34
+gloves|+# to Evasion Rating|1:11,8:19,16:47,25:67,33:88,46:117,54:147
+gloves|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+gloves|+# to Level of all Melee Skills|5:1,41:2
+gloves|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+gloves|+# to maximum Energy Shield|1:10,8:18,16:25,25:31,33:36,46:42,54:48
+gloves|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120,60:140
+gloves|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105
+gloves|+#% of Armour also applies to Elemental Damage|1:14,16:20,36:26,48:32,66:38
+gloves|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+gloves|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+gloves|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+gloves|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+gloves|Adds # to # Cold damage to Attacks|1:1.5,8:4,16:7,33:9.5,46:12,54:14.5,60:18,65:20.5,75:26.5
+gloves|Adds # to # Fire damage to Attacks|1:2,8:4.5,16:8,33:11.5,46:15,54:16,60:20,65:26.5,75:31
+gloves|Adds # to # Lightning damage to Attacks|1:2.5,8:5.5,16:8.5,33:12,46:14.5,54:17,60:21,65:24.5,75:30.5
+gloves|Adds # to # Physical Damage to Attacks|1:2,8:3,16:3.5,33:6,46:7,54:9,60:10.5,65:14,75:17
+gloves|Gain # Life per Enemy Hit with Attacks|8:2,20:3,30:4,40:5
+gloves|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+gloves|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+gloves|Gain Deflection Rating equal to #% of Evasion Rating|1:8,16:12,36:15,48:18,66:21
+gloves|Leech #% of Physical Attack Damage as Life|21:6,38:7,54:8,65:9
+gloves|Leech #% of Physical Attack Damage as Mana|21:5,38:6,54:7,65:8
+helmet|# Life Regeneration per second|1:1,5:2.1,11:3.1,17:4.1,26:6.1,35:9.1,47:13.1,58:18.1
+helmet|#% increased Armour|2:15,16:27,35:43,46:56,54:68,60:80,65:92
+helmet|#% increased Armour and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+helmet|#% increased Armour and Evasion|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+helmet|#% increased Armour, Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+helmet|#% increased Critical Hit Chance|5:10,20:15,30:20,44:25,58:30
+helmet|#% increased Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+helmet|#% increased Energy Shield Recharge Rate|48:16
+helmet|#% increased Evasion Rating|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+helmet|#% increased Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92
+helmet|#% increased Rarity of Items found|3:6,10:8,24:11,29:12,40:15,47:16
+helmet|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+helmet|+# to Accuracy Rating|1:11,11:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+helmet|+# to Armour|1:16,8:28,16:57,25:78,33:99,46:128,54:160,60:191
+helmet|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+helmet|+# to Evasion Rating|1:11,8:19,16:47,25:67,33:88,46:117,54:147,60:177
+helmet|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31,81:34
+helmet|+# to Level of all Minion Skills|5:1,41:2
+helmet|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+helmet|+# to maximum Energy Shield|1:10,8:18,16:25,25:31,33:36,46:42,54:48,60:61
+helmet|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120,60:140,65:160
+helmet|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105,65:125
+helmet|+#% of Armour also applies to Elemental Damage|1:14,16:20,36:26,48:32,66:38
+helmet|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+helmet|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+helmet|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+helmet|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+helmet|Gain Deflection Rating equal to #% of Evasion Rating|1:8,16:12,36:15,48:18,66:21
+quiver|#% increased Attack Speed|1:5,22:8,37:11,60:14
+quiver|#% increased Critical Damage Bonus for Attack Damage|8:10,21:15,31:20,45:25,59:30,74:35
+quiver|#% increased Critical Hit Chance for Attacks|5:10,20:15,30:20,44:25,58:30,72:35
+quiver|#% increased Damage with Bow Skills|1:11,16:21,33:26,46:31,60:36,81:41
+quiver|#% increased Projectile Speed|14:10,27:18,41:26,55:31,82:36
+quiver|+# to Accuracy Rating|1:11,11:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+quiver|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+quiver|+# to Level of all Projectile Skills|5:1
+quiver|+#% Surpassing chance to Pierce a target|11:12,26:15,44:18,61:21,77:24
+quiver|Adds # to # Cold damage to Attacks|1:1.5,8:4,16:7,33:9.5,46:12,54:14.5,60:18,65:20.5
+quiver|Adds # to # Fire damage to Attacks|1:2,8:4.5,16:8,33:11.5,46:15,54:16,60:20,65:26.5
+quiver|Adds # to # Lightning damage to Attacks|1:2.5,8:5.5,16:8.5,33:12,46:14.5,54:17,60:21,65:24.5
+quiver|Adds # to # Physical Damage to Attacks|1:2,8:3,16:3.5,33:6,46:7,54:9,60:10.5,65:14,75:17
+quiver|Bow Attacks have +#% Surpassing chance to fire an additional Projectile|46:25,80:41
+quiver|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41
+quiver|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21
+ring|# Life Regeneration per second|1:1,5:2.1,11:3.1,17:4.1,26:6.1,35:9.1,47:13.1
+ring|#% increased Cast Speed|1:9,18:13,35:15,51:17,60:19
+ring|#% increased Chaos Damage|8:8,16:13,33:18,46:23,65:29,75:35
+ring|#% increased Cold Damage|8:8,16:13,33:18,46:23,65:29,75:35
+ring|#% increased Fire Damage|8:8,16:13,33:18,46:23,65:29,75:35
+ring|#% increased Lightning Damage|8:8,16:13,33:18,46:23,65:29,75:35
+ring|#% increased Mana Regeneration Rate|1:10,18:20,29:30,42:40,55:50,79:60
+ring|#% increased Rarity of Items found|3:6,10:8,24:11,29:12,40:15,47:16
+ring|+# to Accuracy Rating|1:11,11:33,18:61,26:85,36:124,48:168,58:237,67:347
+ring|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+ring|+# to Evasion Rating|1:8,11:18,16:39,25:52,33:80,46:108,54:142,65:175,70:203
+ring|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+ring|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+ring|+# to all Attributes|1:2,11:5,22:8,33:11
+ring|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120
+ring|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105,65:125,70:150,75:165
+ring|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+ring|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+ring|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+ring|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+ring|+#% to all Elemental Resistances|12:3,26:6,40:9,54:12,68:15
+ring|Adds # to # Cold damage to Attacks|1:1.5,8:4,16:7,33:9.5,46:12,54:14.5,60:18,65:20.5,75:26.5
+ring|Adds # to # Fire damage to Attacks|1:2,8:4.5,16:8,33:11.5,46:15,54:16,60:20,65:26.5,75:31
+ring|Adds # to # Lightning damage to Attacks|1:2.5,8:5.5,16:8.5,33:12,46:14.5,54:17,60:21,65:24.5,75:30.5
+ring|Adds # to # Physical Damage to Attacks|1:2,8:3,16:3.5,33:6,46:7,54:9,60:10.5,65:14,75:17
+ring|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41
+ring|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21
+ring|Leech #% of Physical Attack Damage as Life|21:6,38:7
+ring|Leech #% of Physical Attack Damage as Mana|21:5,38:6
+sceptre|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+sceptre|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+sceptre|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+sceptre|#% increased Mana Regeneration Rate|1:10,18:20,29:30,42:40,55:50,79:60
+sceptre|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+sceptre|#% increased Presence Area of Effect|23:36,40:46,56:56,72:66
+sceptre|#% increased Spirit|1:20,8:27,16:33,33:39,46:45,60:51,75:56,82:61
+sceptre|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+sceptre|+# to Accuracy Rating|8:11,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+sceptre|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+sceptre|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+sceptre|+# to Level of all Minion Skills|2:1,25:2,55:3,78:4
+sceptre|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+sceptre|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105,65:125,70:150
+sceptre|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+sceptre|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+sceptre|Allies in your Presence Regenerate # Life per second|1:1,5:2.1,11:3.1,17:4.1,26:6.1,35:9.1,47:13.1,58:18.1,68:23.1,75:29.1
+sceptre|Allies in your Presence deal # to # added Attack Cold Damage|1:2,8:4,16:7,33:9.5,46:12,54:14.5,60:18,65:20.5,75:26.5
+sceptre|Allies in your Presence deal # to # added Attack Fire Damage|1:2,8:4.5,16:8,33:11.5,46:15,54:17.5,60:22,65:25.5,75:32
+sceptre|Allies in your Presence deal # to # added Attack Lightning Damage|1:3,8:5.5,16:8.5,33:12,46:14.5,54:17,60:21,65:24.5,75:30.5
+sceptre|Allies in your Presence deal # to # added Attack Physical Damage|1:2,8:3,16:3.5,33:6,46:7,54:9,60:10.5,65:14,75:17
+sceptre|Allies in your Presence deal #% increased Damage|1:25,8:35,16:45,33:55,46:65,60:75,70:90,82:105
+sceptre|Allies in your Presence have #% increased Attack Speed|5:5,20:8,35:11,55:14
+sceptre|Allies in your Presence have #% increased Cast Speed|6:5,21:9,36:13,56:17
+sceptre|Allies in your Presence have #% increased Critical Damage Bonus|8:10,21:15,30:20,44:25,59:30,73:35
+sceptre|Allies in your Presence have #% increased Critical Hit Chance|11:10,21:15,28:20,41:25,59:30,76:35
+sceptre|Allies in your Presence have +#% to all Elemental Resistances|12:3,26:6,40:9,54:12,68:15,80:17
+sceptre|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+sceptre|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+sceptre|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+sceptre|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+sceptre|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+sceptre|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+sceptre|Minions have #% increased maximum Life|2:21,16:26,32:31,48:36,64:41,80:46
+shield|# to # Physical Thorns damage|1:2,10:6,19:14,38:30,48:50.5,63:81,74:126.5
+shield|#% increased Armour|2:15,16:27,35:43,46:56,54:68,60:80,65:92,75:101
+shield|#% increased Armour and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+shield|#% increased Armour and Evasion|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+shield|#% increased Armour, Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+shield|#% increased Block chance|1:15,33:20,65:25
+shield|#% increased Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+shield|#% increased Energy Shield Recharge Rate|48:16,66:20,81:24
+shield|#% increased Evasion Rating|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+shield|#% increased Evasion and Energy Shield|2:15,16:27,33:43,46:56,54:68,60:80,65:92,75:101
+shield|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+shield|+# to Armour|1:16,8:28,16:57,25:78,33:99,46:128,54:160,60:191,65:222,75:249
+shield|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+shield|+# to Evasion Rating|1:11,8:19,16:47,25:67,33:88,46:117,54:147,60:177,65:208,75:235
+shield|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+shield|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+shield|+# to Stun Threshold|1:6,8:12,15:30,22:50,29:73,36:98,45:125,54:164,63:207,72:254
+shield|+# to maximum Energy Shield|1:10,8:18,16:25,25:31,33:36,46:42,54:48,60:61,65:74,70:81
+shield|+# to maximum Life|1:10,6:20,16:30,24:40,33:60,38:80,46:100,54:120,60:140,65:160,70:180
+shield|+#% of Armour also applies to Elemental Damage|1:14,16:20,36:26,48:32,66:38,81:44
+shield|+#% to Chaos Resistance|16:4,30:8,44:12,56:16,68:20,81:24
+shield|+#% to Cold Resistance|1:6,14:11,26:16,38:21,50:26,60:31,71:36,82:41
+shield|+#% to Fire Resistance|1:6,12:11,24:16,36:21,48:26,60:31,71:36,82:41
+shield|+#% to Lightning Resistance|1:6,13:11,25:16,37:21,49:26,60:31,71:36,82:41
+shield|+#% to Maximum Chaos Resistance|68:1,75:2,81:3
+shield|+#% to Maximum Cold Resistance|68:1,75:2,81:3
+shield|+#% to Maximum Fire Resistance|68:1,75:2,81:3
+shield|+#% to Maximum Lightning Resistance|68:1,75:2,81:3
+shield|+#% to all Maximum Elemental Resistances|75:1,81:2
+shield|Gain Deflection Rating equal to #% of Evasion Rating|1:8,16:12,36:15,48:18,66:21,81:24
+staff|#% chance for Spell Skills to fire # additional Projectiles|45:6,78:9
+staff|#% chance when you gain a Power Charge to gain an additional Power Charge|50:30
+staff|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+staff|#% increased Cast Speed|1:14,15:19,30:24,45:29,60:34,70:38,80:43
+staff|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+staff|#% increased Critical Hit Chance for Spells|11:40,21:50,28:60,41:70,59:80,76:90
+staff|#% increased Critical Spell Damage Bonus|8:15,21:23,30:30,44:38,59:45,73:53
+staff|#% increased Curse Magnitudes|45:13,75:19
+staff|#% increased Decay inflicted|45:31,75:41
+staff|#% increased Elemental Damage with Attacks|4:34,16:48,33:72,46:86,60:100,81:120
+staff|#% increased Exposure Effect|40:25,70:41
+staff|#% increased Flammability Magnitude|15:51,30:61,45:71,60:81,75:91
+staff|#% increased Freeze Buildup|15:31,30:41,45:51,60:61,75:71
+staff|#% increased Mana Regeneration Rate|1:15,18:30,29:45,42:60,55:75,79:90
+staff|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+staff|#% increased Withered Magnitude|50:19,78:31
+staff|#% increased chance to Shock|15:51,30:61,45:71,60:81,75:91
+staff|#% more Spell Damage|1:32,8:38,16:44,33:51,46:58,60:67,70:77,80:88
+staff|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+staff|+# to Accuracy Rating|8:11,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+staff|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+staff|+# to Level of all Chaos Spell Skills|2:1,18:2,36:3,55:4,78:5
+staff|+# to Level of all Cold Spell Skills|2:1,18:2,36:3,55:4,78:5
+staff|+# to Level of all Fire Spell Skills|2:1,18:2,36:3,55:4,78:5
+staff|+# to Level of all Lightning Spell Skills|2:1,18:2,36:3,55:4,78:5
+staff|+# to Level of all Melee Skills|18:2,36:3,55:4,81:5
+staff|+# to Level of all Physical Spell Skills|2:1,18:2,36:3,55:4,78:5
+staff|+# to Level of all Spell Skills|5:1,33:2,55:3,78:4
+staff|+# to maximum Mana|1:20,6:29,16:49,25:69,33:109,38:129,46:159,54:179,60:209,65:249,70:299
+staff|+# to maximum number of Elemental Infusions|65:1,79:2
+staff|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+staff|Adds # to # Physical Damage|1:3.5,8:7,16:10.5,33:14,46:18,54:23.5,60:28.5,65:36.5,75:46
+staff|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+staff|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+staff|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+staff|Gain #% of Damage as Extra Cold Damage|5:26,16:31,33:37,46:43,60:49,80:55
+staff|Gain #% of Damage as Extra Fire Damage|5:26,16:31,33:37,46:43,60:49,80:55
+staff|Gain #% of Damage as Extra Lightning Damage|5:26,16:31,33:37,46:43,60:49,80:55
+staff|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+staff|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+staff|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+wand|#% chance for Spell Skills to fire # additional Projectiles|45:6,78:9
+wand|#% chance when you gain a Power Charge to gain an additional Power Charge|50:30
+wand|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+wand|#% increased Cast Speed|1:9,15:13,30:16,45:19,60:22,70:25,80:28
+wand|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+wand|#% increased Critical Hit Chance for Spells|11:27,21:34,28:40,41:47,59:54,76:60
+wand|#% increased Critical Spell Damage Bonus|8:10,21:15,30:20,44:25,59:30,73:35
+wand|#% increased Curse Magnitudes|45:13,75:19
+wand|#% increased Decay inflicted|45:31,75:41
+wand|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+wand|#% increased Exposure Effect|40:25,70:41
+wand|#% increased Flammability Magnitude|15:51,30:61,45:71,60:81,75:91
+wand|#% increased Freeze Buildup|15:31,30:41,45:51,60:61,75:71
+wand|#% increased Mana Regeneration Rate|1:10,18:20,29:30,42:40,55:50,79:60
+wand|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+wand|#% increased Withered Magnitude|50:19,78:31
+wand|#% increased chance to Shock|15:51,30:61,45:71,60:81,75:91
+wand|#% more Spell Damage|1:20,8:24,16:27,33:32,46:37,60:42,70:47,80:52
+wand|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+wand|+# to Accuracy Rating|8:11,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+wand|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+wand|+# to Level of all Chaos Spell Skills|2:1,24:2,48:3,75:4
+wand|+# to Level of all Cold Spell Skills|2:1,24:2,48:3,75:4
+wand|+# to Level of all Fire Spell Skills|2:1,24:2,48:3,75:4
+wand|+# to Level of all Lightning Spell Skills|2:1,24:2,48:3,75:4
+wand|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+wand|+# to Level of all Physical Spell Skills|2:1,24:2,48:3,75:4
+wand|+# to Level of all Spell Skills|5:1,35:2,60:3
+wand|+# to maximum Mana|1:10,6:15,16:25,25:35,33:55,38:65,46:80,54:90,60:105,65:125,70:150
+wand|+# to maximum number of Elemental Infusions|65:1,79:2
+wand|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+wand|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+wand|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+wand|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+wand|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+wand|Gain #% of Damage as Extra Cold Damage|5:13,16:16,33:19,46:22,60:25,80:28
+wand|Gain #% of Damage as Extra Fire Damage|5:13,16:16,33:19,46:22,60:25,80:28
+wand|Gain #% of Damage as Extra Lightning Damage|5:13,16:16,33:19,46:22,60:25,80:28
+wand|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+wand|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+wand|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8

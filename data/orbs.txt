@@ -1,0 +1,33 @@
+# What to do with the odd items and orbs. One per line:
+# title :: name pattern :: use | keep | save :: group (odd | fix | orb) :: goes on :: what it does :: what to do
+# {main} = your main skill. First matching line wins, so put special ones above general ones.
+Runes :: Rune$ :: use :: odd :: a socket in your weapon or armour :: Adds a stat to a piece of gear. Every rune gives one thing in a weapon and a different thing in armour. :: Right-click the rune, then left-click the item. Weapon first, with one that adds damage. In armour, pick the resistance you're lowest in. No empty socket? An Artificer's Orb adds one. A rune can't be taken back out, only swapped for another.
+Soul Cores :: Soul Core :: keep :: odd :: a socket in your weapon or armour :: Like a rune, but stronger. :: Use it the same way as a rune, on a piece you'll wear for a while.
+Talismans and idols :: Talisman|Idol$ :: keep :: odd :: a socket in your weapon or armour :: Like a rune: it goes in a socket and adds a stat. :: Use it the same way as a rune, on a piece you'll wear for a while.
+Essences :: Essence :: use :: odd :: a blue (magic) item :: Turns a blue item yellow and adds one stat you can count on. The essence's own text names the stat. :: Use it in place of a Regal Orb on a blue item with 2 good stats. Right-click the essence, left-click the item. Perfect essences are different: they work on yellow items, so save those.
+Jewels :: ^Jewel :: use :: odd :: a jewel socket on the passive tree :: A small item with stats that plugs into the passive tree, not into gear. :: Press P and look for a big round empty socket. Spend a point on it, then put the jewel in. No socket yet? Keep the jewel in your stash.
+Abyss bones :: (Rib|Jawbone|Collarbone|Cranium|Vertebrae)$ :: save :: odd :: a yellow (rare) item :: Adds a hidden stat to a yellow item. You then reveal it at a Well of Souls and pick 1 of 3. Ribs are for armour, jawbones for weapons, collarbones for rings, amulets and belts. :: Save them. It's an advanced trick and better on endgame gear.
+Omens :: ^Omen :: save :: odd :: nothing, it works from your bag :: Changes what your next orb does, once. :: Save them for the endgame. Some are worth a lot.
+Catalysts :: Catalyst$ :: save :: odd :: rings and amulets :: Adds quality to a ring or amulet, which boosts one kind of stat on it. :: Save them for jewellery you'll keep at the endgame.
+Distilled emotions :: ^Distilled|^Diluted|^Concentrated :: save :: odd :: your amulet :: Three of them give your amulet a passive skill. :: Save them for the endgame.
+Lesser Jeweller's Orb :: Lesser Jeweller :: use :: fix :: a skill gem :: Gives a skill gem a 3rd support socket. :: Use it on {main}, your main skill. Right-click the orb, then pick the skill.
+Greater and Perfect Jeweller's Orbs :: Jeweller's Orb :: keep :: fix :: a skill gem :: Gives a skill gem a 4th or 5th support socket. :: Only ever on {main}, your main skill. They're rare and worth a lot.
+Artificer's Orb :: Artificer's Orb :: use :: fix :: weapon or armour :: Adds an empty socket, so you can put a rune in. :: Use it on your weapon first, then put a rune in. Skip pieces you're about to replace.
+Blacksmith's Whetstone :: Whetstone :: use :: fix :: your weapon :: Adds quality to a weapon, which means more physical damage. :: Use them all on the weapon you're holding. It's free damage, and you'll find more.
+Armourer's Scrap :: Armourer's Scrap :: use :: fix :: armour pieces :: Adds quality to armour, which means more defence. :: Use them on your body armour first, then the other pieces.
+Arcanist's Etcher :: Etcher :: save :: fix :: wands, staves and sceptres :: Adds quality to a caster weapon. :: Your build doesn't use one. Keep them for another character.
+Gemcutter's Prism :: Gemcutter :: keep :: fix :: a skill gem :: Adds quality to a skill gem, which gives it a small bonus. :: Use it on {main}, your main skill.
+Glassblower's Bauble :: Glassblower :: use :: fix :: a flask :: Adds quality to a flask, so it heals more. :: Use it on your life flask.
+Scroll of Wisdom :: Scroll of Wisdom :: use :: fix :: an unidentified item :: Shows the stats of an item you haven't identified. :: Use them freely. The Hooded One in town also identifies everything for free.
+Shards :: Shard$ :: keep :: fix :: nothing yet :: 10 shards turn into one full orb by themselves. :: Just keep picking them up.
+Orb of Transmutation :: Orb of Transmutation :: use :: orb :: a white item :: Turns a plain white item blue, with 1 stat. :: Use them freely. Greater and Perfect ones are for endgame gear: save those.
+Orb of Augmentation :: Orb of Augmentation :: use :: orb :: a blue item with 1 stat :: Adds a 2nd stat to a blue item. :: Use them freely. Greater and Perfect ones are for endgame gear: save those.
+Regal Orb :: Regal Orb :: keep :: orb :: a blue item with 2 good stats :: Turns a blue item yellow and adds a stat. It keeps the 2 it had. :: Only when you like both stats. Weapon first.
+Orb of Alchemy :: Orb of Alchemy :: use :: orb :: a white item :: Turns a white item straight to yellow with 4 random stats. :: A quick gamble on a strong white weapon or armour piece.
+Exalted Orb :: Exalted Orb :: keep :: orb :: a yellow item with under 6 stats :: Adds 1 random stat to a yellow item. :: Players also trade with these. Use a couple on a really good weapon and save the rest.
+Chaos Orb :: Chaos Orb :: save :: orb :: a yellow item :: Swaps one random stat for a new random one. :: A gamble that can remove your best stat. Save them: players trade with these too.
+Vaal Orb :: Vaal Orb :: save :: orb :: any item :: Corrupts an item: it changes in a random way and can never be changed again. :: Don't use it while levelling. It can ruin a good item.
+Divine Orb :: Divine Orb :: save :: orb :: any item with stats :: Re-rolls the numbers on an item's stats. :: Never use it while levelling. It's worth a lot to other players.
+Orb of Annulment :: Annulment :: save :: orb :: an item with stats :: Removes one random stat. :: Save it for the endgame.
+Orb of Chance :: Orb of Chance :: save :: orb :: a white item :: Turns a white item into a unique, or destroys it. :: Save it for the endgame.
+Mirror of Kalandra :: Mirror :: save :: orb :: any item :: Copies an item. The rarest thing in the game. :: Never use it. Tell your friends.

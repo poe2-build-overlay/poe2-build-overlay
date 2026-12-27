@@ -1,0 +1,305 @@
+# weapon class|stat|level it starts at:lowest roll. From Path of Building PoE2 data (ModItem.lua), PoE 2 1.0
+twomace|#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock|50:11,70:21
+twomace|#% chance when you gain an Endurance Charge to gain an additional Endurance Charge|50:30
+twomace|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+twomace|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+twomace|#% increased Elemental Damage with Attacks|4:34,16:48,33:72,46:86,60:100,81:120
+twomace|#% increased Light Radius|8:5,15:10,30:15
+twomace|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+twomace|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+twomace|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+twomace|+# to Level of all Melee Skills|18:2,36:3,55:4,81:5
+twomace|+# to Maximum Rage|55:8,75:13
+twomace|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+twomace|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+twomace|Adds # to # Cold Damage|1:3,8:6.5,16:11.5,33:19,46:29,54:37,60:53,65:69.5,75:96,81:128
+twomace|Adds # to # Fire Damage|1:3.5,8:7,16:13.5,33:22,46:34,54:45,60:64,65:84.5,75:117.5,81:155
+twomace|Adds # to # Lightning Damage|1:3.5,8:9,16:14.5,33:24.5,46:37,54:43,60:59,65:77.5,75:110,81:142
+twomace|Adds # to # Physical Damage|1:3.5,8:7,16:10.5,33:14,46:18,54:23.5,60:28.5,65:36.5,75:46
+twomace|Break #% increased Armour|55:50,70:76
+twomace|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+twomace|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+twomace|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+twomace|Generate # Glory when you kill an enemy|45:1,75:2
+twomace|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+twomace|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+twomace|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+twomace|Skills which create Fissures have a #% chance to create an additional Fissure|55:40
+onemace|#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock|50:11,70:21
+onemace|#% chance when you gain an Endurance Charge to gain an additional Endurance Charge|50:30
+onemace|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+onemace|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+onemace|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+onemace|#% increased Light Radius|8:5,15:10,30:15
+onemace|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+onemace|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+onemace|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+onemace|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+onemace|+# to Maximum Rage|55:5,75:9
+onemace|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+onemace|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+onemace|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+onemace|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+onemace|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+onemace|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+onemace|Break #% increased Armour|55:50,70:76
+onemace|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+onemace|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+onemace|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+onemace|Generate # Glory when you kill an enemy|45:1,75:2
+onemace|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+onemace|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+onemace|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+onemace|Skills which create Fissures have a #% chance to create an additional Fissure|55:40
+twosword|#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge|50:30
+twosword|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+twosword|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+twosword|#% increased Elemental Damage with Attacks|4:34,16:48,33:72,46:86,60:100,81:120
+twosword|#% increased Light Radius|8:5,15:10,30:15
+twosword|#% increased Magnitude of Damaging Ailments you inflict|55:20,70:31
+twosword|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+twosword|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+twosword|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+twosword|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+twosword|+# to Level of all Melee Skills|18:2,36:3,55:4,81:5
+twosword|+# to Maximum Rage|55:8,75:13
+twosword|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+twosword|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+twosword|Adds # to # Cold Damage|1:3,8:6.5,16:11.5,33:19,46:29,54:37,60:53,65:69.5,75:96,81:128
+twosword|Adds # to # Fire Damage|1:3.5,8:7,16:13.5,33:22,46:34,54:45,60:64,65:84.5,75:117.5,81:155
+twosword|Adds # to # Lightning Damage|1:3.5,8:9,16:14.5,33:24.5,46:37,54:43,60:59,65:77.5,75:110,81:142
+twosword|Adds # to # Physical Damage|1:3.5,8:7,16:10.5,33:14,46:18,54:23.5,60:28.5,65:36.5,75:46
+twosword|Break #% increased Armour|55:50,70:76
+twosword|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+twosword|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+twosword|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+twosword|Generate # Glory when you kill an enemy|45:1,75:2
+twosword|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+twosword|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+twosword|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+onesword|#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge|50:30
+onesword|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+onesword|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+onesword|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+onesword|#% increased Light Radius|8:5,15:10,30:15
+onesword|#% increased Magnitude of Damaging Ailments you inflict|55:20,70:31
+onesword|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+onesword|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+onesword|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+onesword|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+onesword|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+onesword|+# to Maximum Rage|55:5,75:9
+onesword|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+onesword|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+onesword|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+onesword|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+onesword|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+onesword|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+onesword|Break #% increased Armour|55:50,70:76
+onesword|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+onesword|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+onesword|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+onesword|Generate # Glory when you kill an enemy|45:1,75:2
+onesword|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+onesword|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+onesword|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+twoaxe|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+twoaxe|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+twoaxe|#% increased Elemental Damage with Attacks|4:34,16:48,33:72,46:86,60:100,81:120
+twoaxe|#% increased Light Radius|8:5,15:10,30:15
+twoaxe|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+twoaxe|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+twoaxe|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+twoaxe|+# to Level of all Melee Skills|18:2,36:3,55:4,81:5
+twoaxe|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+twoaxe|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+twoaxe|Adds # to # Cold Damage|1:3,8:6.5,16:11.5,33:19,46:29,54:37,60:53,65:69.5,75:96,81:128
+twoaxe|Adds # to # Fire Damage|1:3.5,8:7,16:13.5,33:22,46:34,54:45,60:64,65:84.5,75:117.5,81:155
+twoaxe|Adds # to # Lightning Damage|1:3.5,8:9,16:14.5,33:24.5,46:37,54:43,60:59,65:77.5,75:110,81:142
+twoaxe|Adds # to # Physical Damage|1:3.5,8:7,16:10.5,33:14,46:18,54:23.5,60:28.5,65:36.5,75:46
+twoaxe|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+twoaxe|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+twoaxe|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+twoaxe|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+twoaxe|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+twoaxe|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+oneaxe|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+oneaxe|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+oneaxe|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+oneaxe|#% increased Light Radius|8:5,15:10,30:15
+oneaxe|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+oneaxe|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+oneaxe|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+oneaxe|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+oneaxe|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+oneaxe|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+oneaxe|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+oneaxe|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+oneaxe|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+oneaxe|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+oneaxe|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+oneaxe|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+oneaxe|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+oneaxe|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+oneaxe|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+oneaxe|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+quarterstaff|#% chance when you gain a Power Charge to gain an additional Power Charge|50:30
+quarterstaff|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+quarterstaff|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+quarterstaff|#% increased Elemental Damage with Attacks|4:34,16:48,33:72,46:86,60:100,81:120
+quarterstaff|#% increased Light Radius|8:5,15:10,30:15
+quarterstaff|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+quarterstaff|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+quarterstaff|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+quarterstaff|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+quarterstaff|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+quarterstaff|+# to Level of all Melee Skills|18:2,36:3,55:4,81:5
+quarterstaff|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+quarterstaff|Adds # to # Cold Damage|1:3,8:6.5,16:11.5,33:19,46:29,54:37,60:53,65:69.5,75:96,81:128
+quarterstaff|Adds # to # Fire Damage|1:3.5,8:7,16:13.5,33:22,46:34,54:45,60:64,65:84.5,75:117.5,81:155
+quarterstaff|Adds # to # Lightning Damage|1:3.5,8:9,16:14.5,33:24.5,46:37,54:43,60:59,65:77.5,75:110,81:142
+quarterstaff|Adds # to # Physical Damage|1:3.5,8:7,16:10.5,33:14,46:18,54:23.5,60:28.5,65:36.5,75:46
+quarterstaff|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+quarterstaff|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+quarterstaff|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+quarterstaff|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+quarterstaff|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+quarterstaff|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+bow|#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge|50:30
+bow|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17
+bow|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+bow|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+bow|#% increased Light Radius|8:5,15:10,30:15
+bow|#% increased Magnitude of Damaging Ailments you inflict|55:20,70:31
+bow|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+bow|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+bow|#% reduced Movement Speed Penalty from using Skills while moving|55:10
+bow|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451,82:551
+bow|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+bow|+# to Level of all Projectile Skills|18:1,36:2,55:3,81:4
+bow|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+bow|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+bow|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+bow|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+bow|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+bow|Bow Attacks have +#% Surpassing chance to fire an additional Projectile|46:25,55:75,66:125,82:175
+bow|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+bow|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+bow|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+bow|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+bow|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+crossbow|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17
+crossbow|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+crossbow|#% increased Elemental Damage with Attacks|4:34,16:48,33:72,46:86,60:100,81:120
+crossbow|#% increased Light Radius|8:5,15:10,30:15
+crossbow|#% increased Magnitude of Damaging Ailments you inflict|55:20,70:31
+crossbow|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+crossbow|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+crossbow|#% reduced Movement Speed Penalty from using Skills while moving|55:10
+crossbow|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451,82:551
+crossbow|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+crossbow|+# to Level of all Projectile Skills|18:2,36:3,55:4,81:5
+crossbow|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+crossbow|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+crossbow|Adds # to # Cold Damage|1:3,8:6.5,16:11.5,33:19,46:29,54:37,60:53,65:69.5,75:96,81:128
+crossbow|Adds # to # Fire Damage|1:3.5,8:7,16:13.5,33:22,46:34,54:45,60:64,65:84.5,75:117.5,81:155
+crossbow|Adds # to # Lightning Damage|1:3.5,8:9,16:14.5,33:24.5,46:37,54:43,60:59,65:77.5,75:110,81:142
+crossbow|Adds # to # Physical Damage|1:3.5,8:7,16:10.5,33:14,46:18,54:23.5,60:28.5,65:36.5,75:46
+crossbow|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+crossbow|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+crossbow|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+crossbow|Grenade Skills have +# Cooldown Use|65:1
+crossbow|Grenade Skills have +# Cooldown Uses|72:2
+crossbow|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+crossbow|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+crossbow|Loads # additional bolts|82:2
+spear|#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge|50:30
+spear|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+spear|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+spear|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+spear|#% increased Light Radius|8:5,15:10,30:15
+spear|#% increased Magnitude of Damaging Ailments you inflict|55:20,70:31
+spear|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+spear|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+spear|#% reduced Movement Speed Penalty from using Skills while moving|55:10
+spear|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+spear|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+spear|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+spear|+# to Level of all Projectile Skills|18:1,36:2,55:3,81:4
+spear|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+spear|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+spear|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+spear|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+spear|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+spear|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+spear|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+spear|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+spear|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+spear|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+spear|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+spear|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+flail|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+flail|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+flail|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+flail|#% increased Light Radius|8:5,15:10,30:15
+flail|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+flail|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+flail|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+flail|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+flail|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+flail|+# to Strength|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+flail|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+flail|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+flail|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+flail|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+flail|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+flail|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+flail|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+flail|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+flail|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+flail|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+flail|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+claw|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+claw|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+claw|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+claw|#% increased Light Radius|8:5,15:10,30:15
+claw|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+claw|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+claw|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+claw|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+claw|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+claw|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+claw|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+claw|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+claw|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+claw|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+claw|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+claw|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+claw|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+claw|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+claw|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+claw|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8
+dagger|#% increased Attack Speed|1:5,11:8,22:11,30:14,37:17,45:20,60:23,77:26
+dagger|#% increased Critical Hit Chance|1:10,20:17,30:27,44:37,59:47,73:57
+dagger|#% increased Elemental Damage with Attacks|4:19,16:36,33:53,46:63,60:73,81:87
+dagger|#% increased Light Radius|8:5,15:10,30:15
+dagger|#% increased Magnitude of Damaging Ailments you inflict|55:20,70:31
+dagger|#% increased Physical Damage|1:40,8:50,16:65,33:85,46:110,60:135,75:155,82:170
+dagger|#% reduced Attribute Requirements|24:15,32:20,40:25,52:30,60:35
+dagger|+# to Accuracy Rating|8:16,13:33,18:61,26:85,36:124,48:168,58:237,67:347,76:451
+dagger|+# to Dexterity|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+dagger|+# to Intelligence|1:5,11:9,22:13,33:17,44:21,55:25,66:28,74:31
+dagger|+# to Level of all Melee Skills|18:1,36:2,55:3,81:4
+dagger|+# to Maximum Darkness|50:3,75:7
+dagger|+# to Shade Limit|55:1
+dagger|+#% to Critical Damage Bonus|8:10,21:12,30:14,44:17,59:20,73:23
+dagger|Adds # to # Cold Damage|1:2,8:4.5,16:8,33:14,46:21.5,54:28,60:39,65:51,75:69,81:91
+dagger|Adds # to # Fire Damage|1:2,8:5.5,16:10,33:17,46:26,54:31.5,60:45.5,65:60.5,75:81.5,81:110.5
+dagger|Adds # to # Lightning Damage|1:2.5,8:7,16:10.5,33:18.5,46:28,54:32,60:43,65:56,75:79,81:101.5
+dagger|Adds # to # Physical Damage|1:2.5,8:5.5,16:8.5,33:11,46:14,54:18,60:22,65:28.5,75:35
+dagger|Causes #% increased Stun Buildup|5:21,20:31,30:41,44:51,58:61,74:71
+dagger|Gain # Life per enemy killed|1:4,11:7,22:10,33:19,44:29,55:41,66:54,77:69
+dagger|Gain # Mana per enemy killed|1:2,12:4,23:6,34:10,45:15,56:21,67:28,78:36
+dagger|Grants # Life per Enemy Hit|8:2,20:3,30:4,40:5
+dagger|Leeches #% of Physical Damage as Life|21:6,38:7,54:8,65:9
+dagger|Leeches #% of Physical Damage as Mana|21:5,38:6,54:7,65:8

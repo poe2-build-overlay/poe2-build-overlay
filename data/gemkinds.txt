@@ -1,0 +1,826 @@
+﻿# gem|kind|uncut support gem level (0 = not known)|attribute (str, dex, int). Spirit list: poe2db, support levels: Path of Building
+Raging Spirits|spirit|0|int
+Grim Feast|spirit|0|int
+Withering Presence|spirit|0|int
+Ravenous Swarm|spirit|0|int
+Blasphemy|spirit|0|int
+Barrier Invocation|spirit|0|
+Cast on Minion Death|spirit|0|int
+Cast on Critical|spirit|0|int
+Sacrifice|spirit|0|int
+Herald of Ice|spirit|0|
+Herald of Thunder|spirit|0|dex
+Plague Bearer|spirit|0|dex
+Wind Dancer|spirit|0|dex
+Alchemist's Boon|spirit|0|dex
+Herald of Plague|spirit|0|dex
+Projected Mirage|spirit|0|dex
+Combat Frenzy|spirit|0|dex
+Rhoa Mount|spirit|0|dex
+Trinity|spirit|0|
+Arcane Parry|spirit|0|
+War Banner|spirit|0|
+Herald of Blood|spirit|0|
+Seething Metal|spirit|0|
+Defiance Banner|spirit|0|
+Overwhelming Presence|spirit|0|str
+Dread Banner|spirit|0|
+Berserk|spirit|0|str
+Ghost Dance|spirit|0|
+Scrap Collector|spirit|0|
+Jagged Edge|spirit|0|
+Trail of Caltrops|spirit|0|dex
+Grim Bargain|spirit|0|
+Cloak of Darkness|spirit|0|
+Herald of Ash|spirit|0|str
+Magma Barrier|spirit|0|str
+Scavenged Plating|spirit|0|str
+Iron Ward|spirit|0|str
+Time of Need|spirit|0|str
+Arctic Armour|spirit|0|int
+Mana Remnants|spirit|0|int
+Convalescence|spirit|0|int
+Spirits of Solerai|spirit|0|int
+Blink|spirit|0|int
+Elemental Invocation|spirit|0|
+Siphon Elements|spirit|0|int
+Cast on Elemental Ailment|spirit|0|int
+Elemental Conflux|spirit|0|int
+Archmage|spirit|0|int
+Attrition|spirit|0|
+Shard Scavenger|spirit|0|
+Charge Regulation|spirit|0|
+Lingering Illusion|spirit|0|
+Cast on Dodge|spirit|0|
+Reaper's Invocation|spirit|0|
+Briarpatch|spirit|0|
+Savage Fury|spirit|0|
+Wolf Pack|spirit|0|
+Barkskin|spirit|0|
+Eternal Rage|spirit|0|str
+Feral Invocation|spirit|0|
+Fire Attunement|support|1|str
+Rapid Attacks I|support|1|dex
+Rapid Attacks II|support|4|dex
+Frantic Rapid Attacks|support|0|dex
+Multishot I|support|1|dex
+Multishot II|support|2|dex
+Nova Projectiles|support|2|dex
+Projectile Acceleration|support|1|dex
+Phasing|support|4|dex
+Ballistics|support|0|dex
+Cold Attunement|support|1|int
+Heightened Accuracy I|support|1|dex
+Heightened Accuracy II|support|3|dex
+Magnified Area I|support|1|int
+Magnified Area II|support|3|int
+Lightning Attunement|support|1|dex
+Efficiency I|support|1|str
+Efficiency II|support|4|str
+Supercritical|support|3|int
+Knockback|support|3|str
+Life Leech I|support|2|str
+Life Leech II|support|3|str
+Life Leech III|support|5|str
+Mana Leech|support|2|int
+Oisin's Oath|lineage|0|int
+Chaos Attunement|support|3|int
+Pierce I|support|1|dex
+Pierce II|support|3|dex
+Pierce III|support|5|dex
+Heavy Swing|support|4|str
+Rapid Casting I|support|1|int
+Rapid Casting II|support|4|int
+Shifting Rapid Casting|support|5|int
+Concentrated Area|support|1|int
+Bloodlust|support|0|str
+Surprise Attack|support|2|dex
+Blinding Potency|support|5|dex
+Elemental Penetration|support|2|int
+Fire Penetration II|support|0|str
+Chain I|support|1|dex
+Chain II|support|2|dex
+Chain III|support|5|dex
+Fork|support|3|dex
+Spell Echo|support|2|int
+Elemental Army|support|1|int
+Heavy Projectiles I|support|1|dex
+Heavy Projectiles II|support|3|dex
+Vilenta's Propulsion|lineage|0|int
+Ice Bite I|support|1|int
+Ice Bite II|support|3|int
+Bhatair's Vengeance|support|0|int
+Freeze|support|2|int
+Shock|support|1|dex
+Controlled Destruction|support|1|int
+Elemental Focus|support|3|int
+Wildfire|support|2|int
+Bleed I|support|0|str
+Bleed II|support|0|str
+Bleed III|support|0|str
+Bleed IV|support|0|str
+Poison I|support|0|dex
+Poison II|support|0|dex
+Poison III|support|0|dex
+Maim|support|2|dex
+Immolate|support|3|str
+Lasting Shock|support|2|dex
+Brutality I|support|1|str
+Brutality II|support|2|str
+Pure Brutality|support|5|str
+Momentum|support|2|dex
+Arcane Surge|support|1|int
+Withering Touch|support|1|int
+Expand|support|5|int
+Unleash|support|1|int
+Zarokh's Revolt|support|0|int
+Close Combat I|support|3|dex
+Close Combat II|support|5|dex
+Rage I|support|1|str
+Rage II|support|4|str
+Rage III|support|5|str
+Feeding Frenzy I|support|3|int
+Feeding Frenzy II|support|4|int
+Meat Shield I|support|1|str
+Meat Shield II|support|3|str
+Brutus' Brain|lineage|0|str
+Infernal Legion I|support|2|str
+Infernal Legion II|support|5|str
+Infernal Legion III|support|0|str
+Second Wind I|support|2|dex
+Second Wind II|support|4|dex
+Second Wind III|support|5|dex
+Impending Doom|support|1|int
+Lifetap|support|2|str
+Atalui's Bloodletting|lineage|0|str
+Behead I|support|2|str
+Behead II|support|3|str
+Einhar's Beastrite|lineage|0|str
+Execute I|support|1|str
+Execute II|support|4|str
+Execute III|support|5|str
+Overamplification|support|4|dex
+Jagged Ground|support|2|str
+Tectonic Ground|support|5|str
+Inexorable Critical|support|0|int
+Avowed Inexorable Critical|support|0|int
+Ruthless|support|0|str
+Compressed Duration I|support|1|str
+Compressed Duration II|support|3|str
+Fist of War I|support|1|str
+Fist of War II|support|3|str
+Fist of War III|support|5|str
+Prolonged Duration I|support|1|str
+Prolonged Duration II|support|3|str
+Impact Shockwave|support|1|str
+Hex Bloom|support|2|int
+Frost Nexus|support|2|int
+Shock Siphon|support|0|int
+Shock Conduction I|support|2|int
+Shock Conduction II|support|0|int
+Deep Freeze|support|1|int
+Ignite I|support|1|str
+Ignite II|support|3|str
+Ignite III|support|5|str
+Searing Flame I|support|2|str
+Searing Flame II|support|3|str
+Searing Flame III|support|4|str
+Eternal Flame I|support|1|str
+Eternal Flame II|support|3|str
+Inferno|support|4|str
+Essence Harvest|support|3|int
+Exploit Weakness|support|2|str
+Enraged Warcry I|support|4|str
+Enraged Warcry II|support|5|str
+Neural Overload|support|3|dex
+Pinpoint Critical|support|0|int
+Perpetual Charge|support|1|int
+Corrosion|support|1|dex
+Bursting Plague|support|2|dex
+Fortress I|support|1|int
+Fortress II|support|3|int
+Ahn's Citadel|lineage|0|int
+Frostfire|support|3|int
+Stormfire|support|3|int
+Overabundance I|support|1|dex
+Overabundance II|support|4|dex
+Electrocute|support|2|dex
+Eonyr's Thunder|lineage|0|dex
+Wind Wave|support|0|dex
+Biting Frost I|support|3|int
+Biting Frost II|support|5|int
+Elemental Discharge|support|3|int
+Hourglass|support|1|int
+Fiery Death|support|2|int
+Combustion|support|3|str
+Deadly Herald|support|3|dex
+Mana Flare|support|2|int
+Mana Burst|support|0|int
+Lockdown|support|0|dex
+Stun I|support|2|str
+Stun II|support|4|str
+Relentless Stun|support|5|str
+Mobility|support|3|dex
+Pin|support|1|dex
+Pin II|support|0|dex
+Pin III|support|0|dex
+Find Weakness|support|1|int
+Bounty|support|2|dex
+Bounty II|support|0|dex
+Mana Bounty|support|0|dex
+Life Bounty|support|0|dex
+Minion Instability|support|2|int
+Heightened Curse|support|5|int
+Corpse Conservation|support|3|int
+Decaying Hex|support|3|int
+Wasting Hex|support|3|int
+Focused Curse|support|2|int
+Ritualistic Curse|support|3|int
+Minion Pact I|support|1|int
+Minion Pact II|support|4|int
+Last Gasp|support|1|int
+Tecrod's Revenge|lineage|0|int
+Life Drain|support|1|dex
+Soul Drain|support|3|dex
+Innervate|support|1|dex
+Escalating Poison|support|1|dex
+Charge Profusion I|support|1|dex
+Charge Profusion II|support|5|dex
+Murderous Intent|support|0|dex
+Raging Cry|support|2|str
+Armour Demolisher I|support|1|str
+Armour Demolisher II|support|3|str
+Uruk's Smelting|lineage|0|str
+Rageforged I|support|4|str
+Rageforged II|support|5|str
+Armour Explosion|support|1|str
+Armour Implosion|support|3|str
+Stomping Ground|support|1|str
+Crescendo I|support|1|int
+Crescendo II|support|4|int
+Ancestral Crescendo|support|5|int
+Fire Exposure|support|4|str
+Lightning Exposure|support|4|dex
+Cold Exposure|support|4|int
+Deadly Poison I|support|2|dex
+Deadly Poison II|support|4|dex
+Deep Cuts I|support|3|str
+Deep Cuts II|support|5|str
+Corrupting Cry I|support|3|str
+Corrupting Cry II|support|5|str
+Paquate's Pact|lineage|0|str
+Window of Opportunity I|support|1|dex
+Window of Opportunity II|support|5|dex
+Fire Mastery|support|5|int
+Cold Mastery|support|5|int
+Lightning Mastery|support|5|int
+Chaos Mastery|support|5|int
+Physical Mastery|support|5|int
+Minion Mastery|support|5|int
+Swift Affliction I|support|1|dex
+Swift Affliction II|support|3|dex
+Acute Affliction|support|5|dex
+Intense Agony|support|2|int
+Drain Ailments|support|3|int
+Chaotic Freeze|support|3|int
+Combo Finisher I|support|1|dex
+Combo Finisher II|support|3|dex
+Ailith's Chimes|lineage|0|dex
+Slow Potency|support|1|dex
+Precision I|support|1|dex
+Precision II|support|4|dex
+Clarity I|support|1|int
+Clarity II|support|4|int
+Vitality I|support|1|str
+Vitality II|support|4|str
+Herbalism I|support|2|str
+Herbalism II|support|4|str
+Cannibalism I|support|3|str
+Cannibalism II|support|4|str
+Compound Fracture|support|3|str
+Culling Strike I|support|4|dex
+Culling Strike II|support|5|dex
+Spell Cascade|support|1|int
+Armour Break|support|0|str
+Armour Break II|support|0|str
+Armour Break III|support|0|str
+Longshot I|support|2|dex
+Longshot II|support|3|dex
+Daze|support|0|dex
+Cursed Ground|support|3|int
+Doedre's Undoing|lineage|0|int
+Hayoxi's Fulmination|lineage|0|int
+Zerphi's Infamy|lineage|0|str
+Meginord's Pride|lineage|0|str
+Helbrym's Hide|lineage|0|str
+Elemental Armament I|support|1|str
+Elemental Armament II|support|2|str
+Elemental Confluence|support|5|str
+Cooldown Recovery I|support|3|dex
+Cooldown Recovery II|support|4|dex
+Font of Blood|support|2|str
+Font of Mana|support|2|int
+Aftershock I|support|2|str
+Aftershock II|support|4|str
+Tectonic Slams|support|2|str
+Holy Descent|support|5|str
+Burning Inscription|support|4|int
+Double Barrel I|support|1|str
+Double Barrel II|support|2|str
+Double Barrel III|support|5|str
+Ratha's Assault|lineage|0|dex
+Auto Reload|support|0|str
+Ammo Conservation I|support|2|dex
+Ammo Conservation II|support|4|dex
+Measured Ammo Conservation|support|5|dex
+Arjun's Medal|lineage|0|dex
+Nimble Reload|support|4|dex
+Fresh Clip|support|2|str
+Rapid Clip|support|4|str
+Sacrificial Lamb I|support|1|int
+Sacrificial Lamb II|support|3|int
+Branching Fissures I|support|0|str
+Branching Fissures II|support|0|str
+Upheaval|support|1|str
+Seismic Upheaval|support|5|str
+Kaom's Madness|lineage|0|str
+Lasting Ground|support|0|str
+Ricochet I|support|2|dex
+Ricochet II|support|4|dex
+Urgent Totems I|support|2|str
+Urgent Totems II|support|3|str
+Urgent Totems III|support|0|str
+Long Fuse I|support|4|str
+Long Fuse II|support|5|str
+Payload|support|4|dex
+Potent Exposure|support|2|int
+Reinforced Totems I|support|0|str
+Reinforced Totems II|support|0|str
+Considered Casting|support|2|int
+Wildshards I|support|3|int
+Wildshards II|support|5|int
+Sione's Temper|lineage|0|int
+Icicle|support|2|int
+Glacier|support|2|int
+Heft|support|5|str
+Rising Tempest|support|2|int
+Extraction|support|3|int
+Astral Projection|support|3|int
+Practiced Combo|support|3|dex
+Culmination I|support|3|dex
+Culmination II|support|5|dex
+Expanse|support|1|int
+Excise|support|0|int
+Execrate|support|0|int
+Energy Retention|support|3|int
+Ferocity|support|0|dex
+Sacrificial Offering|support|3|int
+Guatelitzi's Ablation|lineage|0|int
+Danse Macabre|support|2|int
+Energy Capacitor|support|3|int
+Boundless Energy I|support|2|int
+Boundless Energy II|support|4|int
+Harmonic Remnants I|support|2|int
+Harmonic Remnants II|support|3|int
+Fluke|support|3|int
+Ixchel's Torment|lineage|0|int
+Zenith I|support|1|int
+Zenith II|support|3|int
+Bidding I|support|2|int
+Bidding II|support|4|int
+Master's Will|support|5|int
+Commandment|support|0|int
+Adhesive Grenades I|support|2|dex
+Adhesive Grenades II|support|3|dex
+Retaliate I|support|2|str
+Retaliate II|support|4|str
+Salvo|support|3|dex
+Cadence|support|2|dex
+Volt|support|2|dex
+Bone Shrapnel|support|2|int
+Alignment I|support|3|dex
+Alignment II|support|4|dex
+Alignment III|support|0|dex
+Derange|support|4|int
+Charged Shots I|support|3|dex
+Charged Shots II|support|5|dex
+Profanity|support|1|int
+Pervasive Profanity|support|5|int
+Burgeon I|support|1|int
+Burgeon II|support|4|int
+Steadfast I|support|1|str
+Steadfast II|support|3|str
+Innocence's Ambition|lineage|0|str
+Sin's Lament|lineage|0|int
+Stormchain|support|0|dex
+Verglas|support|3|int
+Embitter|support|2|int
+Battershout|support|1|str
+Abiding Hex|support|2|int
+Rusted Spikes|support|0|str
+Crazed Minions|support|4|int
+From the Icy Brink|support|4|int
+Spectral Volley|support|4|dex
+Deathmarch|support|2|int
+Acrimony|support|2|int
+Concoct I|support|2|str
+Concoct II|support|4|str
+Ambrosia I|support|2|int
+Ambrosia II|support|3|int
+Persistent Ground I|support|2|str
+Persistent Ground II|support|5|str
+Persistent Ground III|support|0|str
+Selfless Remnants|support|5|str
+Remnant Potency|support|3|str
+Remnant Resonance|support|5|str
+Remnant Potency III|support|0|str
+Reverberate|support|0|str
+Clash|support|3|str
+Malady|support|0|dex
+Syzygy|support|0|str
+Overextend|support|0|dex
+Retreat I|support|1|dex
+Retreat II|support|3|dex
+Retreat III|support|5|dex
+Pursuit I|support|1|dex
+Pursuit II|support|3|dex
+Pursuit III|support|5|dex
+Overreach|support|0|dex
+Commiserate|support|0|dex
+Blindside|support|0|dex
+Hit and Run|support|4|dex
+Crackling Barrier|support|0|int
+Defy I|support|2|str
+Defy II|support|5|str
+Volatility|support|0|int
+Muster|support|3|int
+Hulking Minions|support|4|int
+Caltrops|support|3|dex
+Haemocrystals|support|2|str
+Spar|support|0|str
+Dauntless|support|0|str
+Magnetic Remnants|support|0|int
+Ancestral Call I|support|4|str
+Ancestral Call II|support|5|str
+Ahuana's Aid|support|0|str
+Quill Burst|support|3|str
+Ancestral Aid|support|0|str
+Shocking Leap|support|2|dex
+Barbs I|support|3|str
+Barbs II|support|5|str
+Barbs III|support|0|str
+Arms Length|support|0|str
+Charm Bounty|support|0|dex
+Thornskin I|support|2|str
+Thornskin II|support|4|str
+Mysticism I|support|2|int
+Mysticism II|support|4|int
+Direstrike I|support|2|str
+Direstrike II|support|4|str
+Upwelling I|support|0|int
+Upwelling II|support|0|int
+Warm Blooded|support|3|dex
+Cool Headed|support|3|str
+Strong Hearted|support|3|int
+Untouchable|support|0|dex
+Refraction I|support|2|str
+Refraction II|support|3|str
+Subjugation|support|5|str
+Cirel's Cultivation|lineage|0|str
+Splinter Totem I|support|3|str
+Splinter Totem II|support|5|str
+Punch Through|support|3|dex
+Rip|support|3|str
+Tear|support|3|str
+Brink I|support|1|str
+Brink II|support|3|str
+Tireless|support|1|str
+Volcanic Eruption|support|2|str
+Frenzied Riposte|support|2|dex
+Heightened Charges|support|2|dex
+Incision|support|0|str
+Delayed Gratification|support|2|dex
+Loyalty|support|2|int
+Romira's Requital|lineage|0|int
+Rearm I|support|1|dex
+Rearm II|support|5|dex
+Delayed Reaction|support|4|dex
+Gambleshot|support|3|int
+Unerring Power|support|0|dex
+Impale|support|4|dex
+Perfection|support|4|dex
+Deliberation|support|3|dex
+Short Fuse I|support|2|str
+Short Fuse II|support|4|str
+Undermine|support|0|str
+Mark for Death I|support|2|str
+Mark for Death II|support|4|str
+Admixture|support|0|dex
+Stoicism I|support|3|str
+Stoicism II|support|5|str
+Relentless Rage|support|0|str
+Brambleslam|support|5|str
+Charge Inhibitor|support|2|dex
+Infusion Inhibitor|support|2|int
+Fire Inhibitor|support|4|str
+Cold Inhibitor|support|4|int
+Lightning Inhibitor|support|4|dex
+Static Shocks|support|3|int
+Grounding Rod|support|3|int
+Hardy Totems I|support|2|str
+Hardy Totems II|support|4|str
+Tawhoa's Tending|lineage|0|str
+Encroaching Ground|support|2|int
+Living Lightning I|support|2|int
+Living Lightning II|support|4|int
+Frozen Spite|support|2|dex
+Electromagnetism|support|3|int
+Dominus' Grasp|lineage|0|dex
+Flame Pillar|support|0|str
+Streamlined Rounds|support|3|dex
+Perfected Endurance|support|4|dex
+Enduring Impact I|support|1|str
+Enduring Impact II|support|4|str
+Crater|support|2|str
+Vanguard I|support|1|str
+Vanguard II|support|3|str
+Crystalline Shards|support|1|int
+Skittering Stone I|support|2|str
+Skittering Stone II|support|4|str
+Dialla's Desire|lineage|0|int
+Kalisa's Crescendo|lineage|0|int
+Durability I|support|2|dex
+Xoph's Pyre|lineage|0|str
+Esh's Radiance|lineage|0|int
+Tul's Stillness|lineage|0|dex
+Uul-Netol's Embrace|lineage|0|str
+Rakiata's Flow|lineage|0|dex
+Rigwald's Ferocity|lineage|0|dex
+Uhtred's Exodus|lineage|0|str
+Uhtred's Omen|lineage|0|str
+Uhtred's Augury|lineage|0|str
+Daresso's Passion|lineage|0|str
+Atziri's Allure|lineage|0|int
+Atziri's Communion|lineage|0|int
+Atziri's Impatience|lineage|0|dex
+Tacati's Ire|lineage|0|dex
+Zarokh's Refrain|lineage|0|int
+Garukhan's Resolve|lineage|0|dex
+Kurgal's Leash|lineage|0|int
+Kulemak's Dominion|lineage|0|int
+Amanamu's Tithe|lineage|0|str
+Varashta's Blessing|lineage|0|int
+Arbiter's Ignition|lineage|0|int
+Arakaali's Lust|lineage|0|dex
+Tasalio's Rhythm|lineage|0|dex
+Xibaqua's Rending|lineage|0|int
+Khatal's Rejuvenation|lineage|0|int
+Morgana's Tempest|lineage|0|int
+Creeping Chill|support|1|int
+Mark of Siphoning I|support|1|int
+Mark of Siphoning II|support|4|int
+Thrill of the Kill I|support|1|int
+Thrill of the Kill II|support|3|int
+Exposing Cry|support|4|str
+Opening Move|support|1|str
+Accelerated Growth|support|2|int
+Malignant Growth|support|5|int
+Fan The Flames I|support|2|str
+Fan The Flames II|support|4|str
+Coursing Current|support|1|int
+Poison Spores|support|3|dex
+Deadly Resolve|support|3|str
+Advancing Storm|support|4|int
+Echoing Cry|support|4|str
+Gorge|support|2|int
+Charged Sparks|support|2|int
+Polar Sparks|support|4|int
+Lunar Bombardment|support|2|int
+Controlled Hazard|support|4|dex
+Brittle Armour|support|3|int
+Rending Apex|support|0|str
+Practical Magic|support|3|int
+Practical Magic II|support|0|int
+Blazing Critical|support|4|int
+Concussive Spells|support|4|int
+Eternal Mark|support|3|int
+Catalysing Elements|support|5|int
+Burst Nova|support|4|dex
+Charged Mark|support|5|dex
+Minion Splash I|support|2|str
+Minion Splash II|support|5|str
+Her Declaration|lineage|0|
+Prototype Seventeen|lineage|0|
+Seraph's Heart|lineage|0|
+Uhtred's Rite|lineage|0|
+Trickster's Shard|lineage|0|
+Arbiter's Reach|lineage|0|
+Tangmazu's Thurible|lineage|0|
+Esh's Prowess|lineage|0|
+Breachlord's Rift|lineage|0|
+Breachlord's Amalgam|lineage|0|
+Vruun's Aftermath|lineage|0|
+Vruun's Inevitability|lineage|0|str
+Uhtred's Constellation|lineage|0|
+Medved's Felling|lineage|0|
+Vorana's Siege|lineage|0|
+Styrn's Mountain|lineage|0|
+Styrn's Ferocity|lineage|0|
+Catha's Brilliance|lineage|0|
+Morrigan's Insight|lineage|0|
+Tul's Avalanche|lineage|0|
+Concussive Runes|support|0|
+Runic Infusion|support|0|
+Runeforged Blades|support|0|
+Runic Extraction|support|0|
+Scouring Flame|support|0|
+Fist Of Kalguur|support|0|
+Healing Runes|support|0|
+Olroth's Conviction|lineage|0|
+Olroth's Hubris|lineage|0|
+Overpowering Fury|support|3|str
+Sharpened Blades|support|2|dex
+Blood Reave|support|4|dex
+Shattering Parry|support|1|dex
+Open Wound|support|1|str
+Open Wound II|support|5|str
+Eroding Sands|support|1|str
+Vampirism|support|1|dex
+Sandstorm|support|2|dex
+Wind Blades|support|5|dex
+Blade Eruption|support|1|dex
+Overchannel|support|2|dex
+Ancestral Advantage|support|3|str
+Defensive Stance|support|2|str
+Abundant Remnants I|support|2|int
+Abundant Remnants II|support|4|int
+Imminent Doom|support|1|int
+Impaling Blade I|support|1|dex
+Atmospheric Mana|support|5|int
+Spectral Twinshot|support|5|dex
+Spectral Staggershot|support|5|dex
+Durability II|support|4|dex
+Decay|support|3|int
+Hyrri's Draw|lineage|0|dex
+Amplification|support|2|dex
+Pinned|support|2|int
+Glorious Carnage|support|1|str
+Bloodthirst|support|2|str
+Cleaving Stance|support|3|dex
+Reprieve|support|3|int
+Gouge|support|2|str
+Dismember I|support|1|dex
+Dismember II|support|3|dex
+Growing Storm|support|4|int
+Puppet Master I|support|2|int
+Puppet Master II|support|4|int
+Unstable Ground|support|1|str
+Escalating Totems|support|3|str
+Ngamahu's Fire|lineage|0|str
+Ancestral Inferno|support|4|str
+Sevira's Devotion|lineage|0|str
+Breaking Pin|support|1|str
+Sitting Duck|support|3|dex
+Font of Anger|support|1|str
+Viridi's Lead|lineage|0|dex
+Infernal Empowerment|support|1|str
+Quench|support|1|dex
+Galvanising Blades I|support|1|dex
+Galvanising Blades II|support|3|dex
+Lundara's Gale|support|0|int
+Impaling Blade II|support|3|dex
+Impaling Blade III|support|5|dex
+Splintering Ice|support|1|int
+Prolonged Electrocution|support|3|int
+Planned Fuse|support|5|str
+Beguiling Shades|support|3|int
+Volatile Shades|support|1|int
+Resilient Shades I|support|2|int
+Resilient Shades II|support|5|int
+Excision|support|3|dex
+Conceal|support|1|dex
+Sevira's Malice|lineage|0|int
+Darktongue's Reproach|lineage|0|int
+Explosive Retreat|support|2|dex
+Greatwolf's Bane|lineage|0|str
+Solerai's Spite|lineage|0|
+Stunforged|support|1|str
+Multitrap|support|4|dex
+Calculated Traps|support|4|int
+Silas' Hunger|lineage|0|dex
+Frenzied Slicing|support|0|dex
+Inner Rage|support|5|str
+Dark Torture|support|5|dex
+Chain Reaction|support|3|dex
+Cloud Of Vipers|support|3|dex
+Skitterbots|support|5|int
+Sand and Death|support|4|dex
+Deatheater|support|4|dex
+Rapid Attacks|support|1|dex
+Multishot|support|1|dex
+Heightened Accuracy|support|1|dex
+Magnified Area|support|1|int
+Efficiency|support|1|str
+Life Leech|support|2|str
+Pierce|support|1|dex
+Rapid Casting|support|1|int
+Chain|support|1|dex
+Heavy Projectiles|support|1|dex
+Ice Bite|support|1|int
+Bleed|support|0|str
+Poison|support|0|dex
+Brutality|support|1|str
+Close Combat|support|3|dex
+Rage|support|1|str
+Feeding Frenzy|support|3|int
+Meat Shield|support|1|str
+Infernal Legion|support|2|str
+Second Wind|support|2|dex
+Behead|support|2|str
+Execute|support|1|str
+Compressed Duration|support|1|str
+Fist of War|support|1|str
+Prolonged Duration|support|1|str
+Shock Conduction|support|2|int
+Ignite|support|1|str
+Searing Flame|support|2|str
+Eternal Flame|support|1|str
+Enraged Warcry|support|4|str
+Fortress|support|1|int
+Overabundance|support|1|dex
+Biting Frost|support|3|int
+Stun|support|2|str
+Minion Pact|support|1|int
+Charge Profusion|support|1|dex
+Armour Demolisher|support|1|str
+Rageforged|support|4|str
+Crescendo|support|1|int
+Deadly Poison|support|2|dex
+Deep Cuts|support|3|str
+Corrupting Cry|support|3|str
+Window of Opportunity|support|1|dex
+Swift Affliction|support|1|dex
+Combo Finisher|support|1|dex
+Precision|support|1|dex
+Clarity|support|1|int
+Vitality|support|1|str
+Herbalism|support|2|str
+Cannibalism|support|3|str
+Culling Strike|support|4|dex
+Longshot|support|2|dex
+Elemental Armament|support|1|str
+Cooldown Recovery|support|3|dex
+Aftershock|support|2|str
+Double Barrel|support|1|str
+Ammo Conservation|support|2|dex
+Sacrificial Lamb|support|1|int
+Branching Fissures|support|0|str
+Ricochet|support|2|dex
+Urgent Totems|support|2|str
+Long Fuse|support|4|str
+Reinforced Totems|support|0|str
+Wildshards|support|3|int
+Culmination|support|3|dex
+Boundless Energy|support|2|int
+Harmonic Remnants|support|2|int
+Zenith|support|1|int
+Bidding|support|2|int
+Adhesive Grenades|support|2|dex
+Retaliate|support|2|str
+Alignment|support|3|dex
+Charged Shots|support|3|dex
+Burgeon|support|1|int
+Steadfast|support|1|str
+Concoct|support|2|str
+Ambrosia|support|2|int
+Persistent Ground|support|2|str
+Retreat|support|1|dex
+Pursuit|support|1|dex
+Defy|support|2|str
+Ancestral Call|support|4|str
+Barbs|support|3|str
+Thornskin|support|2|str
+Mysticism|support|2|int
+Direstrike|support|2|str
+Upwelling|support|0|int
+Refraction|support|2|str
+Splinter Totem|support|3|str
+Brink|support|1|str
+Rearm|support|1|dex
+Short Fuse|support|2|str
+Mark for Death|support|2|str
+Stoicism|support|3|str
+Hardy Totems|support|2|str
+Living Lightning|support|2|int
+Enduring Impact|support|1|str
+Vanguard|support|1|str
+Durability|support|2|dex
+Mark of Siphoning|support|1|int
+Thrill of the Kill|support|1|int
+Fan The Flames|support|2|str
+Minion Splash|support|2|str
+Abundant Remnants|support|2|int
+Dismember|support|1|dex
+Puppet Master|support|2|int
+Galvanising Blades|support|1|dex
+Resilient Shades|support|2|int

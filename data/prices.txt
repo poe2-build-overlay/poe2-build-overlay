@@ -1,0 +1,13 @@
+﻿# Rough orb values for the "what orbs are worth" list on the Orbs tab. Prices move every day: these are a guide, not a quote.
+# First line that starts with "checked" is the date shown. Then: name :: about how many Exalted Orbs one is worth :: tier (small | mid | big | top)
+checked :: 28 December 2026
+Orb of Transmutation :: 0.25 :: small
+Orb of Augmentation :: 0.25 :: small
+Regal Orb :: 0.9 :: small
+Exalted Orb :: 1 :: mid
+Artificer's Orb :: 1.2 :: mid
+Orb of Alchemy :: 1.4 :: mid
+Gemcutter's Prism :: 3 :: mid
+Vaal Orb :: 4.5 :: mid
+Chaos Orb :: 18 :: big
+Divine Orb :: 350 :: top

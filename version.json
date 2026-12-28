@@ -1,6 +1,6 @@
 {
-    "version":  "2026.1227.1",
-    "notes":  "First version that updates itself.",
+    "version":  "2026.1228.1",
+    "notes":  "New on the Orbs tab: what each orb is worth, and plain tips for buying in the Market.",
     "files":  {
                   "big-guide.ps1":  "79a91dcd3603ea5b165f21fc6a29c4bde58d48deb05fbd5c0ada2684fffc5cdc",
                   "data/gemids.json":  "2df3241aea96996fb7512af3614057eb5fe883bf48c0866c083728b6797a7d38",
@@ -10,6 +10,7 @@
                   "data/guides.txt":  "6df0c063a39d04a775835b32de723ba2cf93e120ff4af1a5dfb6c9f092201cf1",
                   "data/orbs.txt":  "c58b4ef5053d2e37830aaa0d9225c35a419538da846dab7ece8d2f71d69c205e",
                   "data/passivestats.txt":  "891d3e225c61a678cce8761d9b565ab521b92a3df40d167e9e92f66fe03f8e11",
+                  "data/prices.txt":  "4d9cdcfb1e9ad6e826e7e1e4c4d43c0e9cb5809f868fc7fa2c8e6267e31543cb",
                   "data/rewards.txt":  "b648ea4abcc097d2390c69d67af54d6ed7df5bf8bb6b1ea1a342e2456fa00f12",
                   "data/route.txt":  "caac22a38bdb7cf105b6809b47944903f9502cf2b9346bf394a5f2927ea61ed2",
                   "data/slotmods.json":  "4bc875090cd9f9a1e331391fffb32b5c56f30403c0c11ed50d85028ab653c9b5",
@@ -23,7 +24,7 @@
                   "Install.vbs":  "31b73c7b258a00cb7d20f9fc972ac81fd606c64ab47038ffbab046e8508fa19b",
                   "item-check.ps1":  "9fc8f227709cfd2b690754aae407b0d9b33f643686301b92bedc65e7efd5cb98",
                   "now-page.ps1":  "3fc515ebb39e59a7b6a20ce28a3bf2aa325c91c276a1597ffb17a8e3f76aeec6",
-                  "orbs-page.ps1":  "8d8f987fefee58aecb7231497395f006ead9bf8b2d25a39f4d83620303d2d6f4",
+                  "orbs-page.ps1":  "9aa9f4ed8abd08b023fe30161588c17bb3980f698a186683e1cdacaaa60316fe",
                   "overlay.ps1":  "c5c7203c07b16bc22fb6cac59641ab53ca7c17e7cc4dc90efb5444bd769948fb",
                   "pob-import.ps1":  "0bc2c573b7111ce2ef192ee309a1fb175366af1bd0c9141677f1c3c6dbaa3560",
                   "README.txt":  "c4a4864d190fc779eb9815ac0518afc974965de960c5cd400be0d398cc6c04a2",
@@ -31,6 +32,6 @@
                   "Start Overlay.vbs":  "6563894124d097c9eb71030edafc4965cd3edf6370fa3fb61d343a303834cc4c",
                   "tree-view.ps1":  "5899fd874fe257cf17be104a016967514643788e2d358d48ff1d4b7597e00688",
                   "update.ps1":  "0c6c71ba4c3acd49be11ab1a6a5f510d7fe4861382bdd3475929cb590dbe5d8e",
-                  "version.txt":  "841ea69a27f9d8dbabcd1705faf9924f830b2fbde401a9836ae6635ff1f82652"
+                  "version.txt":  "fa2d46222d6a25a0379465ee5672ed6c0d1ec83660fdfdc3e0108e416ab798b3"
               }
 }

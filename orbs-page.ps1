@@ -95,9 +95,57 @@ function Add-OrbRow($p, $o) {
     foreach ($x in $t, $d, $w) { [void]$b.Children.Add($x) }
     [void]$p.Children.Add($b)
 }
+# ---- what orbs are worth, and how to buy with them (data\prices.txt) ----
+$script:orbPrices = @(); $script:orbPriceDate = ''
+try {
+    foreach ($l in (Get-Content (Join-Path $here 'data\prices.txt') -Encoding UTF8 -ErrorAction Stop)) {
+        if ($l -match '^\s*#' -or -not $l.Trim()) { continue }
+        $f = @($l -split '\s*::\s*')
+        if ($f[0].Trim() -eq 'checked') { $script:orbPriceDate = "$($f[1])".Trim(); continue }
+        if ($f.Count -ge 3) { $script:orbPrices += [pscustomobject]@{ name = $f[0].Trim(); ex = [double]::Parse($f[1].Trim(), [Globalization.CultureInfo]::InvariantCulture); tier = $f[2].Trim() } }
+    }
+} catch {}
+$script:orbTierCol = @{ small = '#8E8E93'; mid = '#C7C7CC'; big = '#FFD60A'; top = '#30D158' }
+$script:orbTierName = @{ small = 'pocket change'; mid = 'everyday money'; big = 'worth a lot'; top = 'the big one' }
+function Format-OrbWorth([double]$ex) {
+    if ($ex -eq 1) { return 'the everyday coin' }
+    if ($ex -ge 0.75 -and $ex -lt 1) { return 'just under 1 Exalted' }
+    if ($ex -lt 1) { return "about $([int][Math]::Round(1 / $ex)) of these = 1 Exalted" }
+    return "about $(if ($ex -ge 10) { [int][Math]::Round($ex) } else { $ex }) Exalted"
+}
+function Add-WorthSection($p) {
+    if (-not @($script:orbPrices).Count) { return }
+    Add-Head $p 'what orbs are worth  ·  buying and selling'
+    Add-Text $p "Prices in the Market are in orbs. The Exalted Orb is the everyday coin, so everything here is measured in those." $brText 11.5
+    $last = ''
+    foreach ($o in @($script:orbPrices | Sort-Object ex)) {
+        $g = New-Object System.Windows.Controls.Grid; $g.Margin = '2,2,4,2'
+        foreach ($w in '*', 'Auto') { $c = New-Object System.Windows.Controls.ColumnDefinition; $c.Width = $w; [void]$g.ColumnDefinitions.Add($c) }
+        $a = New-Object System.Windows.Controls.TextBlock; $a.FontSize = 12; $a.Foreground = $brText; $a.Text = $o.name
+        if ($o.tier -ne $last) { $r = New-Object System.Windows.Documents.Run "   $([char]0x25CF) $($script:orbTierName[$o.tier])"; $r.Foreground = Br $script:orbTierCol[$o.tier]; $r.FontSize = 10.5; [void]$a.Inlines.Add($r); $last = $o.tier }
+        $b = New-Object System.Windows.Controls.TextBlock; $b.FontSize = 11.5; $b.Foreground = Br $script:orbTierCol[$o.tier]; $b.Text = Format-OrbWorth $o.ex
+        [System.Windows.Controls.Grid]::SetColumn($b, 1); [void]$g.Children.Add($a); [void]$g.Children.Add($b); [void]$p.Children.Add($g)
+    }
+    Add-Text $p "Rough values from $($script:orbPriceDate). They move every day and are different in each league. The Currency Exchange in game shows today's real rate." $brFaint 10
+    Add-Text $p 'Buying something' $brText 11.5
+    foreach ($s in @(
+        "A price of 1 Transmutation, Augmentation or Regal is cheap. Don't pick between two items on the orb. Pick the better item.",
+        "Every Market buy also costs gold on top of the orb price. The listing shows it. A big gold fee can matter more than the orb.",
+        "Never pay with an orb worth far more than the price. Swap it for smaller orbs at the Currency Exchange first.",
+        "Before you buy, put your mouse on the item and press Ctrl+C. I'll say if it beats what you're wearing.",
+        "Check you can wear it: your level, and the Strength, Dexterity and Intelligence it needs."
+    )) { Add-Bullet $p $s }
+    Add-Text $p 'Selling and saving' $brText 11.5
+    foreach ($s in @(
+        "Spend the pocket-change orbs on your own gear while you level. They're worth too little to save.",
+        "Keep Exalted Orbs for buying gear. Keep Chaos and Divine Orbs: one of those buys a lot of gear.",
+        "Short of one kind of orb? The Currency Exchange swaps orbs for other orbs. It opens part way through the campaign and each swap costs gold."
+    )) { Add-Bullet $p $s }
+}
 function Add-OrbsPage($p) {
     $p.Children.Clear()
     Add-Text $p "Not sure what something in your bag or stash is? Put your mouse on it and press Ctrl+C. I'll say what it does and whether to use it now or save it." $brDim 11
+    try { Add-WorthSection $p } catch { Write-ErrLog 'orb worth' $_ }
     Add-Head $p 'the odd bits that add stats'
     foreach ($o in @($script:orbList | Where-Object { $_.group -eq 'odd' })) { Add-OrbRow $p $o }
     Add-Head $p 'make one item better  ·  easy way'

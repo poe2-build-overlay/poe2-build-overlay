@@ -205,7 +205,7 @@ function Get-GameBuildFiles([string]$path) {
             }
         } finally { $z.Dispose() }
     } else {
-        $out += @{ name = [IO.Path]::GetFileNameWithoutExtension($path); json = (Get-Content $path -Raw -Encoding UTF8 | ConvertFrom-Json) }
+        $out += @{ name = [IO.Path]::GetFileNameWithoutExtension($path); json = ([IO.File]::ReadAllText($path, [Text.Encoding]::UTF8) | ConvertFrom-Json) }
     }
     if (-not $out.Count) { throw "There's no build in that file. Use the file from Mobalytics' Download Build File button." }
     return $out
@@ -219,7 +219,14 @@ function Import-GameBuild([string]$path, [string]$name, [string]$buildDir, [stri
     $byS = @{}; foreach ($p in $tree.nodes.psobject.Properties) { if ($p.Value.s) { $byS[$p.Value.s] = $p.Value } }
     $first = $files[0].json
     $cls = ''; $asc = ''
-    if ($script:ascIds[$first.ascendancy]) { $cls, $asc = $script:ascIds[$first.ascendancy] } elseif ($first.ascendancy) { $cls = ($first.ascendancy -replace '\d+$', '') }
+    # a levelling guide often has no ascendancy in its first part (or in any part), so look through all of them
+    $ascId = "$(@($files | ForEach-Object { $_.json.ascendancy } | Where-Object { $_ } | Select-Object -First 1))"
+    if ($ascId -and $script:ascIds[$ascId]) { $cls, $asc = $script:ascIds[$ascId] } elseif ($ascId) { $cls = ($ascId -replace '\d+$', '') }
+    if (-not $cls) {
+        # no ascendancy anywhere: take the class from the guide's name or the file's name
+        $hay = "$($first.name) $([IO.Path]::GetFileNameWithoutExtension($path)) $(@($files | ForEach-Object { $_.name }) -join ' ')"
+        foreach ($c in 'Warrior', 'Sorceress', 'Ranger', 'Mercenary', 'Monk', 'Witch', 'Huntress', 'Druid', 'Duelist', 'Shadow') { if ($hay -match "\b$c\b") { $cls = $c; break } }
+    }
     if (-not $name) { $name = ($first.name -replace '^[^-]+ - ', '' -replace '^\[[^\]]*\]\s*', '').Trim() }
     if (-not $name) { $name = 'Imported build' }
 
@@ -230,7 +237,7 @@ function Import-GameBuild([string]$path, [string]$name, [string]$buildDir, [stri
         $i++; $j = $f.json
         $gemList = @(); $supOrder = @(); $seen = @{}
         foreach ($s in @($j.skills)) {
-            if (-not $s.id) { continue }
+            if (-not $s -or -not $s.id) { continue }
             $sk = Get-GemName $gems $s.id; if ($seen[$sk]) { continue }; $seen[$sk] = $true
             $sups = @($s.support_skills | Where-Object { $_.id } | ForEach-Object { Get-GemName $gems $_.id })
             $from = if ($s.level_interval) { [int]$s.level_interval[0] } else { 0 }
@@ -238,6 +245,7 @@ function Import-GameBuild([string]$path, [string]$name, [string]$buildDir, [stri
             foreach ($su in $sups) { if ($supOrder -notcontains $su) { $supOrder += $su } }
         }
         foreach ($p in @($j.passives)) {
+            if (-not $p -or -not $p.id) { continue }
             $n = $byS[$p.id]; if (-not $n) { continue }
             $nm = $n.n.Trim()
             if ($n.a) { if ($n.t -eq 'N' -and $ascOrder -notcontains $nm) { [void]$ascOrder.Add($nm) } }
@@ -245,7 +253,8 @@ function Import-GameBuild([string]$path, [string]$name, [string]$buildDir, [stri
         }
         $gear = [ordered]@{}
         foreach ($it in @($j.inventory_slots)) {
-            $sn = $slotNames[$it.inventory_id]; if (-not $sn -or $gear.Contains($sn)) { continue }
+            if (-not $it -or -not $it.inventory_id) { continue }
+            $sn = $slotNames["$($it.inventory_id)"]; if (-not $sn -or $gear.Contains($sn)) { continue }
             if ($it.unique_name) { $gear[$sn] = "$($it.unique_name) (unique)" }
             elseif ($it.additional_text) {
                 $ls = @("$($it.additional_text)" -split "`r?`n" | ForEach-Object { ($_ -replace '^\d+\.\s*', '').Trim() } | Where-Object { $_ })

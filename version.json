@@ -1,6 +1,6 @@
 {
-    "version":  "2026.1228.1",
-    "notes":  "New on the Orbs tab: what each orb is worth, and plain tips for buying in the Market.",
+    "version":  "2026.1231.1",
+    "notes":  "Fixed: levelling guides with no ascendancy now import (the \"Index operation failed\" error).",
     "files":  {
                   "big-guide.ps1":  "79a91dcd3603ea5b165f21fc6a29c4bde58d48deb05fbd5c0ada2684fffc5cdc",
                   "data/gemids.json":  "2df3241aea96996fb7512af3614057eb5fe883bf48c0866c083728b6797a7d38",
@@ -26,12 +26,12 @@
                   "now-page.ps1":  "3fc515ebb39e59a7b6a20ce28a3bf2aa325c91c276a1597ffb17a8e3f76aeec6",
                   "orbs-page.ps1":  "9aa9f4ed8abd08b023fe30161588c17bb3980f698a186683e1cdacaaa60316fe",
                   "overlay.ps1":  "c5c7203c07b16bc22fb6cac59641ab53ca7c17e7cc4dc90efb5444bd769948fb",
-                  "pob-import.ps1":  "0bc2c573b7111ce2ef192ee309a1fb175366af1bd0c9141677f1c3c6dbaa3560",
+                  "pob-import.ps1":  "fafd9fe35293319f5cae058194871921c29704341afdc4f020086028172317e4",
                   "README.txt":  "c4a4864d190fc779eb9815ac0518afc974965de960c5cd400be0d398cc6c04a2",
                   "setup.ps1":  "803d942eff2ceb19918554b0041f070c5910c9595f56c01ec2927835a0f71b2d",
                   "Start Overlay.vbs":  "6563894124d097c9eb71030edafc4965cd3edf6370fa3fb61d343a303834cc4c",
                   "tree-view.ps1":  "5899fd874fe257cf17be104a016967514643788e2d358d48ff1d4b7597e00688",
                   "update.ps1":  "0c6c71ba4c3acd49be11ab1a6a5f510d7fe4861382bdd3475929cb590dbe5d8e",
-                  "version.txt":  "fa2d46222d6a25a0379465ee5672ed6c0d1ec83660fdfdc3e0108e416ab798b3"
+                  "version.txt":  "542b60b0192ce2a60432e4b5fb4b24062000aa5c66ab3d09024f8249052b76c7"
               }
 }

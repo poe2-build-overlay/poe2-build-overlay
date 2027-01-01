@@ -265,6 +265,11 @@ function Import-GameBuild([string]$path, [string]$name, [string]$buildDir, [stri
         $variants += [ordered]@{ id = "v$i"; label = $label; gems = $gemList; supportOrder = $supOrder; passivesUpTo = $passiveOrder.Count; gear = $gear; tips = @(); planner = $j }
     }
     if (-not $passiveOrder.Count -and -not @($variants | ForEach-Object { $_.gems }).Count) { throw "That file has no skills or passives the overlay can read." }
+    # a guide's early parts can take ascendancy nodes its last part swaps out. Added together that's more than the 8 points you get,
+    # so keep only what the last part with any ascendancy uses (earliest picks first).
+    $lastAsc = @()
+    foreach ($f in $files) { $la = @(@($f.json.passives) | Where-Object { $_ -and $_.id -and $byS[$_.id] -and $byS[$_.id].a -and $byS[$_.id].t -eq 'N' } | ForEach-Object { $byS[$_.id].n.Trim() }); if ($la.Count) { $lastAsc = $la } }
+    if ($lastAsc.Count) { $keep = @($ascOrder | Where-Object { $lastAsc -contains $_ }); $ascOrder = New-Object System.Collections.ArrayList; foreach ($x in $keep) { [void]$ascOrder.Add($x) } }
 
     $whens = 'First ascendancy (1st trial)', 'First ascendancy (1st trial)', 'Second ascendancy (2nd trial)', 'Second ascendancy (2nd trial)', 'Third ascendancy', 'Third ascendancy', 'Fourth ascendancy', 'Fourth ascendancy'
     $k = 0
@@ -301,7 +306,7 @@ function Get-PlannerDir {
     return $d
 }
 
-function Get-PlannerPath($tree, [string]$cls, [string]$asc, [string[]]$targets, [string[]]$ascTargets) {
+function Get-PlannerPath($tree, [string]$cls, [string]$asc, [string[]]$targets, [string[]]$ascTargets, [int]$ascMax = 8) {
     # walk the tree from the class start to each target, nearest first, and keep every node on the way
     if (-not $script:adj) {
         $script:adj = @{}
@@ -335,7 +340,17 @@ function Get-PlannerPath($tree, [string]$cls, [string]$asc, [string[]]$targets, 
     if ($asc -and $ascTargets.Count) {
         $as = New-Object 'System.Collections.Generic.HashSet[string]'
         $st = ($tree.nodes.psobject.Properties | Where-Object { $_.Value.a -eq $asc -and $_.Value.t -eq 'S' } | Select-Object -First 1).Name
-        if ($st) { [void]$as.Add($st); & $walk $as $ascTargets $asc; $out += @($as) }
+        if ($st) {
+            [void]$as.Add($st)
+            # you only ever get 8 ascendancy points, and every node on the way costs one. Take the guide's picks in order and stop before going over.
+            foreach ($at in $ascTargets) {
+                $try = New-Object 'System.Collections.Generic.HashSet[string]' (, [string[]]@($as))
+                & $walk $try @($at) $asc
+                if (($try.Count - 1) -gt $ascMax) { break }
+                $as = $try
+            }
+            $out += @($as)
+        }
     }
     return @($out | ForEach-Object { $tree.nodes.$_.s } | Where-Object { $_ })
 }
@@ -359,8 +374,10 @@ function Export-PlannerBuild($b, [string]$treeFile) {
                 if (-not $tree) { $tree = Get-Content $treeFile -Raw -Encoding UTF8 | ConvertFrom-Json }
                 $upTo = [int]$v.passivesUpTo; if ($upTo -le 0 -or $upTo -gt @($b.passiveOrder).Count) { $upTo = @($b.passiveOrder).Count }
                 $want = @(@($b.passiveOrder) | Select-Object -First $upTo)
-                $ascWant = @(@($b.ascendancyOrder) | ForEach-Object { $_.name } | Select-Object -First ([math]::Min(2 * $i, 8)))
-                $pass = Get-PlannerPath $tree $cls $asc $want $ascWant
+                $ascWant = @(@($b.ascendancyOrder) | ForEach-Object { $_.name })
+                # points you can have by this stage: 2 per trial, and the last stage shows the whole plan (8)
+                $ascPts = if ($i -ge $vs.Count) { 8 } else { [math]::Min(2 * $i, 8) }
+                $pass = Get-PlannerPath $tree $cls $asc $want $ascWant $ascPts
             }
             $skills = @()
             foreach ($g in @($v.gems)) {

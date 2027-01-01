@@ -93,7 +93,9 @@ function Sync-Planner($b) {
         $dir = Get-PlannerDir; if (-not $dir) { return }
         $src = Get-Item (Join-Path $buildDir "$($b.id).json")
         $pre = 'Overlay - ' + ($b.short -replace '[\\/:*?"<>|\[\]]', '')
-        if (@(Get-ChildItem $dir -Filter '*.build' | Where-Object { $_.Name -like "$pre*" -and $_.LastWriteTime -ge $src.LastWriteTime }).Count) { return }
+        # write them again when the guide changed, or when an update changed how they're made
+        $since = $src.LastWriteTime; try { $mk = (Get-Item (Join-Path $here 'pob-import.ps1')).LastWriteTime; if ($mk -gt $since) { $since = $mk } } catch {}
+        if (@(Get-ChildItem $dir -Filter '*.build' | Where-Object { $_.Name -like "$pre*" -and $_.LastWriteTime -ge $since }).Count) { return }
         [void](Export-PlannerBuild $b (Join-Path $here 'data\tree-1_0.json'))
     } catch { if (Get-Command Write-ErrLog -EA SilentlyContinue) { Write-ErrLog 'Planner' $_ } }
 }
